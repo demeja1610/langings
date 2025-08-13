@@ -1,0 +1,33 @@
+.link{
+    position: relative;
+    transition: .3s;
+    text-decoration: none;
+    display: inline-block;
+
+    &::before, &::after{
+        content: "";
+        width: 0%;
+        height: 1px;
+        background-color: #c69c6d;
+        position: absolute;
+        bottom: 0;
+        transition: .3s;
+    }
+
+    &::before{
+        left: 50%;
+        transform: translateX(-98%);
+    }
+
+    &::after{
+        right: 50%;
+        transform: translateX(98%);
+    }
+
+    &:hover{
+
+        &::before, &::after{
+            width: 55%;
+        }
+    }
+}

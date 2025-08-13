@@ -1,0 +1,15 @@
+.logo{
+  color: #2d2829;
+  font-family: "Playfair Display";
+  font-size: 23px;
+  font-weight: 700;
+  line-height: 32.69px;
+  letter-spacing: 0.36px;
+  text-decoration: none;
+  margin-top: -8px;
+  transition: .3s;
+
+    &:hover{
+      color: #f50049;
+    }
+}

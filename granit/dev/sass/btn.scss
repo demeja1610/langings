@@ -1,0 +1,15 @@
+.btn{
+  background-color: #ffd200;
+  border:none;
+  transition: 0.3s;
+  color: #0d0d0d;
+  font-family: "Gotham Pro";
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 22px;
+
+  &:hover{
+    background-color: lighten(#ffd200, 20%);
+    cursor: pointer;
+  }
+}

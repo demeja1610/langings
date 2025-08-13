@@ -1,0 +1,43 @@
+.third-section{
+    padding-top: 50px;
+
+    >.container{
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    &__title{
+        width: 100%;
+        color: #ffffff;
+        font-family: "Proxima Nova";
+        font-size: 56px;
+        font-weight: 300;
+        text-transform: uppercase;
+        margin-bottom: 30px;
+    }
+}
+
+@media(max-width: 920px){
+    .third-section{
+        padding-left: 25px;
+        padding-right: 25px;
+    }
+}
+
+@media(max-width: 675px){
+    .third-section{
+        
+        &__title{
+            text-align: center;
+        }
+    }
+}
+
+@media(max-width: 480px){
+    .third-section{
+        
+        &__title{
+            font-size: 35px;
+        }
+    }
+}

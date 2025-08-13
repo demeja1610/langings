@@ -1,0 +1,109 @@
+.sixth-section{
+
+    .container{
+        padding-top: 50px;
+        position: relative;
+    }
+
+    &__title{
+        font-family: "Chift Display";
+        font-size: 40px;
+        font-weight: 700;
+        line-height: 40px;
+        text-transform: uppercase;
+        text-align: center;
+        margin-bottom: 15px;
+    }
+
+    &__subtitle{
+        color: #3a5896;
+        font-family: "Playfair Display";
+        font-size: 30px;
+        font-weight: 700;
+        font-style: italic;
+        line-height: 30px;
+        text-align: center;
+        margin-bottom: 40px;
+    }
+
+    .wrapper{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-bottom: 20px;
+    }
+
+    &__doc-image{
+        width: 21%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-bottom: 30px;
+        min-width: 140px;
+    }
+
+    &__book{
+        position: absolute;
+        top: -117px;
+        left: -390px;
+    }
+}
+
+@media(max-width: 1550px){
+    .sixth-section{
+
+        &__title, &__subtitle{
+            position: relative;
+            z-index: 2;
+        }
+    }
+}
+
+@media(max-width: 768px){
+    .sixth-section{
+
+        &__title{
+            font-size: 30px;
+            line-height: 30px;
+            margin-bottom: 10px;
+        }
+        
+        &__subtitle{
+            font-size: 20px;
+            line-height: 25px;
+            margin-bottom: 40px;
+        }
+
+        .container{
+            padding: 50px 25px;
+            padding-bottom: 0;
+        }
+
+        &__book{
+           top: -80px;
+        }
+
+        &__doc-image{
+            margin-bottom: 20px;
+
+        }
+    }
+}
+
+@media(max-width: 560px){
+    .sixth-section{
+
+        .wrapper{
+            justify-content: center;
+        }
+    }
+}
+
+@media(max-width: 330px){
+    .sixth-section{
+
+        &__doc-image{
+            min-width: 120px;
+        }
+    }
+}

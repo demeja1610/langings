@@ -1,0 +1,121 @@
+.first-section{
+    width: 100%;
+    min-height: 100vh;
+    height: 100vh;
+    background-image: url(../images/webp/bg-1.webp);
+    position: relative;
+    background-repeat: no-repeat;
+    background-position: top center;
+    background-attachment: fixed;
+    background-size: cover;
+    padding-bottom: 0;
+    @include bg-before-linear();
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    &__title{
+        font-size: 72px;
+        position: relative;
+        color: $white;
+        margin-bottom: 0;
+    }
+
+    &__subtitle{
+        font-size: 150px;
+        line-height: 140px;
+        margin-bottom: 90px;
+        color: $white;
+
+        &::before{
+            background-color: $white;
+            bottom: -60px;
+        }
+    }
+
+    &__learn{
+        width: 160px;
+        display: block;
+        margin: 0 auto;
+    }
+}
+
+@media(min-width: 1921px){
+    .first-section{
+        padding-top: 23vh;
+    
+        &__title{
+            font-size: 7.2vh;
+        }
+    
+        &__subtitle{
+            font-size: 15vh;
+            line-height: 14vh;
+            margin-bottom: 12.5vh;
+    
+            &::before{
+                bottom: -6vh;
+            }
+        }
+    
+        &__learn{
+            width: 9vw;
+            max-width: 13vw;
+        }
+    }
+}
+
+@media(max-width: 1024px){
+    .first-section{
+    
+        &__title{
+            font-size: 50px;
+            margin-bottom: 10px;
+        }
+    
+        &__subtitle{
+            font-size: 100px;
+            line-height: 90px;
+            margin-bottom: 70px;
+
+            &::before{
+                bottom: -30px;
+            }
+        }
+    }
+}
+
+@media(max-width: 580px){
+    .first-section{
+        
+    
+        &__title{
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+    
+        &__subtitle{
+            font-size: 70px;
+            line-height: 60px;
+            margin-bottom: 70px;
+        }
+    }
+}
+
+@media(max-width: 400px){
+    .first-section{
+        
+    
+        &__title{
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+    
+        &__subtitle{
+            font-size: 50px;
+            line-height: 45px;
+            margin-bottom: 70px;
+        }
+    }
+}

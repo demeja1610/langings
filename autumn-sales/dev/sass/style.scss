@@ -1,0 +1,181 @@
+// requires
+@import 'fonts.scss';
+@import 'scrollbar.scss';
+@import 'custom-toastify.scss';
+
+// libs
+@import 'libs/bootstrap.scss';
+@import 'libs/animate.scss';
+@import 'libs/accordion.scss';
+@import 'libs/toastify.scss';
+
+// components
+@import 'components/container.scss';
+@import 'components/btn.scss';
+@import 'components/title.scss';
+@import 'components/subtitle.scss';
+@import 'components/navbar.scss';
+@import 'components/going.scss';
+@import 'components/products.scss';
+@import 'components/path.scss';
+@import 'components/accordeon.scss';
+@import 'components/contact-form.scss';
+@import 'components/contacts.scss';
+@import 'components/modal.scss';
+@import 'components/overlay.scss';
+@import 'components/parallax.scss';
+@import 'components/policy-trigger.scss';
+@import 'components/policy.scss';
+@import 'components/header-toggler.scss';
+
+// sections
+@import 'sections/main-header.scss';
+@import 'sections/first.scss';
+@import 'sections/second.scss';
+@import 'sections/third.scss';
+@import 'sections/fourth.scss';
+@import 'sections/sixth.scss';
+@import 'sections/seventh.scss';
+@import 'sections/eighth.scss';
+@import 'sections/ninth.scss';
+@import 'sections/main-footer.scss';
+@import 'sections/404.scss';
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    overflow-x: hidden;
+
+    &.active-overlay{
+        overflow: hidden;
+    }
+}
+
+body{
+    overflow-x: hidden;
+    font-family: "Gotham Pro";
+    height: 100%;
+    min-height: 100vh;
+
+    >.policy-section{
+        padding-top: 120px;
+    }
+
+    &.active-menu{
+
+        .main-header{
+            transform: translate(0,0);
+        }
+
+        .header-toggler{
+
+            &__icon{
+                background-color: transparent;
+
+                &::before{
+                    background-color: #fff;
+                    transform: translate(0, 0px) rotate(-45deg);
+                }
+
+                &::after{
+                    background-color: #fff;
+                    transform: translate(0, 0px) rotate(45deg);
+                }
+            }
+        }
+
+        .modal{
+            z-index: 5;
+        }
+    }
+
+    > div[style]:not(.toastify):not(.lg-backdrop),
+    .cbalink {
+        display: none !important;
+    }
+}
+
+img[data-src], source[data-srcset]{
+    opacity: 0;
+    transition: .3s;
+
+    &.loaded{
+        opacity: 1;
+    }
+}
+
+.design-dev{
+    font-size: 11px;
+    text-align: center;
+}
+
+.no-webp{
+
+    .fifth{
+        background-image: url(../images/fifth-bg.png) !important;
+
+        .parallax{
+            background-image: url(../images/parallax-2.png) !important;
+            
+        }
+    }
+    
+    .seventh{
+
+        &__tariff{
+
+            &-include{
+    
+                &--yes{
+    
+                    &::before{
+                        background-image: url(../images/check.png);
+                    }
+                }
+            }
+        }
+    }
+
+    .path{
+        background-image: url(../images/ease.png) !important;
+    }
+
+    .ninth{
+        background-image: url(../images/parallax-3.png) !important;
+    }
+}
+
+.dn{
+    display: none;
+}
+
+@media(max-width: 992px){
+    body{
+        
+        >.policy-section{
+            padding-top: 50px;
+        }
+    }
+}
+
+@media(max-width: 380px){
+    body{
+
+        &.active-menu{
+
+            .header-toggler{
+
+                &__icon{
+
+                    &::before, &::after{
+                        background-color: lighten(#333, 20%);
+                    }
+                }
+            }
+        }
+    }
+}

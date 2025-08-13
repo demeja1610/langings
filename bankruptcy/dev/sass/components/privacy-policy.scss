@@ -1,0 +1,9 @@
+.privacy-policy{
+    cursor: pointer;
+    transition: .3s;
+    text-decoration: underline;
+
+    &:hover{
+        color: #3a5895;
+    }
+}

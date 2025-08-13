@@ -1,0 +1,24 @@
+.main-footer{
+  @include container(940);
+  padding-top: 18px;
+  padding-bottom: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+@media(max-width: 970px){
+  .main-footer{
+    padding: 15px;
+  }
+}
+
+@media(max-width: 570px){
+  .main-footer{
+    flex-direction: column;
+
+    .logo, .policy-trigger{
+      margin-bottom: 10px;
+    }
+  }
+}

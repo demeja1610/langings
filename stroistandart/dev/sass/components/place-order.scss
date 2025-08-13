@@ -1,0 +1,104 @@
+.place-order{
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  background-color: #fff;
+  padding: 15px;
+  padding-top: 30px;
+  width: 500px;
+  z-index: 13;
+  transition: .4s;
+  transform: translateX(-100%);
+  overflow: auto;
+
+  >::-webkit-scrollbar-thumb{
+    width: 5px !important;
+  }
+
+  &__close{
+    @extend .modal__close;
+    top: 0;
+    right: 0;
+    transform: translate(-10px, 10px);
+    outline: none;
+    width: 30px;
+    height: 30px;
+
+    &::before, &::after{
+      background-color: lighten($sc2, 30%);
+      transition: .3s;
+    }
+
+    &:hover{
+      transform: translate(-10px, 10px);
+      &::before, &::after{
+        background-color: $sc2;
+      }
+    }
+  }
+
+  &__title{
+    font-weight: 500;
+    font-size: 22px;
+    text-align: center;
+    margin-bottom: 15px;
+  }
+
+  &__body{
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__total{
+    text-align: center;
+    padding: 10px;
+    border: 1px solid lighten($color: $sc2, $amount: 50%);
+    margin-bottom: 5px;
+    color:$sc4;
+    font-weight: 500;
+  }
+
+  &__delivery{
+    margin-bottom: 15px;
+    font-style: 16px;
+    text-align: left;
+    padding: 5px;
+    border: 1px solid lighten($color: $sc2, $amount: 50%);
+  }
+
+  &__form{
+    display: flex;
+    flex-direction: column;
+
+    .grecaptcha{
+      width: 100%;
+      overflow: hidden;
+    }
+
+    p{
+      text-align: center;
+    }
+  }
+
+  &__send{
+    width: 100%;
+    align-self: flex-end;
+    margin-bottom: 15px;
+  }
+
+  .policy__trigger{
+    text-decoration: underline;
+    cursor: pointer;
+  }
+
+  &.active{
+    transform: translateX(0);
+  }
+}
+
+@media(max-width: 500px){
+  .place-order{
+    width: 100%;
+  }
+}

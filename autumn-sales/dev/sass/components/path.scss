@@ -1,0 +1,132 @@
+.path{
+    // background-image: url(../images/webp/ease.webp);
+    background-repeat: no-repeat;
+    background-position: top 30px right 5.55555%;
+
+    .row{
+        align-items: center;    
+    }
+
+    &__item{
+        margin-bottom: 120px;
+
+        &-title{
+            font-size: 30px;
+            font-weight: 700;
+            letter-spacing: 0.75px;
+            margin-bottom: 35px;
+        }
+
+        &__desc{
+            font-size: 17px;
+            font-weight: 300;
+            line-height: 24px;
+        }
+
+        &--first{
+            align-self: flex-end;
+
+            .path__item-desc{
+                text-align: left;
+            }
+        }
+
+        &--second{
+            align-self: flex-start;
+            margin-bottom: 250px;
+
+            .path__item-title{
+                text-align: right;
+            }
+
+            .path__item-desc{
+                text-align: right;
+            }
+        }
+
+        &--third{
+            margin-bottom: 0;
+            
+            .path__item-title{
+                margin-bottom: 45px;
+            }
+        }
+    }
+}
+
+@media(max-width: 991px){
+    .path{
+        background-position: top 0px center;
+
+        &__item{
+
+            &-title{
+                margin-bottom: 10px;
+            }
+
+            &--first{
+                align-self: center;
+                margin-bottom: 230px;
+
+                .path__item-title{
+                    text-align: center;
+                }
+
+                .path__item-desc{
+                    text-align: center;
+                }
+            }
+
+            &--second{
+                align-self: center;
+                margin-bottom: 100px;
+
+                .path__item-title{
+                    text-align: center;
+                }
+    
+                .path__item-desc{
+                    text-align: center;
+                }
+            }
+
+            &--third{
+
+                .path__item-title{
+                    margin-bottom: 10px;
+                }
+            }
+        }
+    }
+}
+
+@media(max-width: 576px){
+    .path{
+        background-position: top 0px left 25%;
+
+        &__item{
+
+            br{
+                display: none;
+            }
+        }
+    }
+}
+
+@media(max-width: 500px){
+    .path{
+
+        &__item{
+
+            &--first{
+                margin-bottom: 200px;
+            }
+        }
+    }
+}
+
+@media(max-width: 380px){
+    .path{
+        background-position: top 50px left 25%;
+    }
+}

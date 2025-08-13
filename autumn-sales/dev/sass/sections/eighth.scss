@@ -1,0 +1,51 @@
+.eighth{
+    background-color: #008aff;
+    position: relative;
+    padding: 70px 10px;
+    background-repeat: no-repeat;
+    background-size: contain;
+
+    &__deco{
+        position: absolute;
+
+        &--1{
+            top: 0;
+            left: 0;
+        }
+
+        &--2{
+            top: 0;
+            right: 6.5104%;
+        }
+    }
+
+    >.container{
+        position: relative;
+    }
+
+    &__title{
+        margin-bottom: 100px;
+    }
+}
+
+@media(max-width: 1199px){
+    .eighth{
+        padding: 50px 10px;
+
+        &__title{
+            margin-bottom: 30px;
+        }
+    }
+}
+
+@media(max-width: 575px){
+    .eighth{
+
+        &__accordeon{
+
+            .accordeon__title{
+                font-size: 16px;
+            }
+        }
+    }
+}

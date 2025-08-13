@@ -1,0 +1,42 @@
+.navbar{
+    width: 100%;
+    padding: 0;
+
+    &-nav{
+        width: 100%;
+        display: flex;
+        justify-content: flex-end;
+    }
+
+    &-brand{
+        padding: 0;
+        margin: 0;
+
+        &__logo{
+            display: block;
+
+            >img{
+                width: 100%;
+                height: auto;
+            }
+        }
+    }
+
+    &.navbar-dark .navbar-toggler {
+        color: #fff;
+        border-color: #fff;
+
+        &-icon{
+            color: #fff;
+        }
+    }
+}
+
+@media(max-width: 390px){
+    .navbar{
+
+        &-brand{
+            width: 50px;
+        }
+    }
+}

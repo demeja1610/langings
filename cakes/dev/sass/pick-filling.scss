@@ -1,0 +1,244 @@
+.pick-filling{
+  display: flex;
+
+  &__slider{
+
+    &-item{
+      display: flex;
+      align-items: center;
+      padding-right: 10px;
+    }
+  }
+
+  &__name{
+    color: #2f2f2f;
+    font-family: Circe;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 54.65px;
+    letter-spacing: 0.04px;
+    margin-bottom: 10px;
+  }
+
+  &__image{
+    background-color: #fbebea;
+    margin-right: 40px;
+    padding-top: 40px;
+  }
+
+  &__desc{
+    max-width: 270px;
+    color: #2f2f2f;
+    font-family: Circe;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 24px;
+    margin-bottom: 10px;
+  }
+
+  &__price{
+    color: #2f2f2f;
+    font-family: "Playfair Display";
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 59.17px;
+  }
+
+  &__pick{
+    width: 180px;
+    height: 51px;
+    color: #fefefe;
+    font-family: Circe;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 26.73px;
+    text-transform: uppercase;
+  }
+}
+
+@media(max-width: 1300px){
+  .pick-filling{
+
+    .slider{
+
+      &__counter{
+        right: 100px;
+      }
+
+      &__controls{
+
+        &--next{
+          right: 100px;
+        }
+      }
+    }
+  }
+}
+
+@media(max-width: 1180px){
+  .pick-filling{
+
+    .slider{
+
+      &__wrapper{
+        padding-top: 15px;
+        max-width: 650px;
+      }
+
+      &__controls{
+
+        &--next{
+          right: -75px;
+        }
+        
+        &--prev{
+          left: -75px;
+        }
+      }
+
+      &__counter{
+        right: 0px;
+      }
+    }
+
+    &__slider{
+
+      &-item{
+        justify-content: center;
+      }
+    }
+
+    &__name{
+      font-size: 18px;
+      line-height: 1;
+      margin-bottom: 5px;
+    }
+
+    &__desc{
+      font-size: 16px;
+      line-height: 19px;
+      margin-bottom: 0;
+    }
+
+    &__price{
+      font-size: 20px;
+      line-height: 36.03px;
+      margin-bottom: 20px;
+    }
+
+    &__pick{
+      width: 135px;
+      height: 43px;
+    }
+
+    &__image{
+      padding-top: 0;
+      margin-right: 25px;
+    }
+  }
+}
+
+@media(max-width: 1080px){
+  .pick-filling{
+
+    .slider{
+
+      &__wrapper{
+        max-width: 500px;
+      }
+    }
+  }
+}
+
+@media(max-width: 870px){
+  .pick-filling{
+
+    .slider{
+
+      &__wrapper{
+        max-width: 450px;
+      }
+    }
+  }
+}
+
+@media(max-width: 768px){
+  .pick-filling{
+
+    .slider{
+
+      &__wrapper{
+        max-width: 420px;
+      }
+    }
+  }
+}
+
+@media(max-width: 760px){
+  .pick-filling{
+    flex-direction: column;
+
+    .slider{
+
+      &__wrapper{
+        align-self: center;
+      }
+    }
+  }
+}
+
+@media(max-width: 760px){
+
+  .pick-filling{
+
+    &__text{
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    &__image{
+      margin-bottom: 10px;
+      margin-right: 0;
+    }
+
+    &__name, &__price, &__desc{
+      text-align: center;
+    }
+
+    .slider{
+
+      &__item{
+        flex-direction: column;
+      }
+    }
+  }
+}
+
+@media(max-width: 670px){
+  .pick-filling{
+
+    &__price, &__desc{
+      text-align: center;
+    }
+
+    &__image{
+      margin-bottom: 40px;
+    }
+
+    .slider{
+
+      &__wrapper{
+        padding: 0;
+      }
+
+      &__dots{
+        position: absolute;
+        top: 126px;
+        left: 50%;
+        transform: translateX(-50%);
+      }
+    }
+    
+  }
+}

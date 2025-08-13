@@ -1,0 +1,76 @@
+.slider{
+    overflow-x: hidden;
+    position: relative;
+
+    &__viewport{
+        display: flex;
+        transition: .5s;
+    }
+
+    &__item{
+        width: 100%;
+    }
+
+    .slick-prev{
+        width: 22px;
+        height: 12px;
+        position: absolute;
+        top: 50%;
+        background-image: url(../images/svg/icon-chevron.svg);
+        background-repeat: no-repeat;
+        border: none;
+        background-color: transparent;
+        opacity: 0.18;
+        transform: rotate(90deg);
+        cursor: pointer;
+        outline: none;
+        left: 0;
+        color: transparent;
+        z-index: 1;
+        transition: .3s;
+
+        &:hover{
+            opacity: 0.5;
+            transform: rotate(90deg) scale(1.2);
+        }
+    }
+
+    .slick-next{
+        width: 22px;
+        height: 12px;
+        position: absolute;
+        top: 50%;
+        background-image: url(../images/svg/icon-chevron.svg);
+        background-repeat: no-repeat;
+        border: none;
+        background-color: transparent;
+        opacity: 0.18;
+        cursor: pointer;
+        outline: none;
+        right: 0;
+        transform: rotate(-90deg);
+        color: transparent;
+        z-index: 1;
+        transition: .3s;
+
+        &:hover{
+            opacity: 0.5;
+            transform: rotate(-90deg) scale(1.2);
+        }
+    }
+}
+
+@media(min-width: 1921px){
+    .slider{
+    
+        .slick-prev{
+            width: 1.145833vw;
+            height: 1.2vh;
+        }
+    
+        .slick-next{
+            width: 1.145833vw;
+            height: 1.2vh;
+        }
+    }
+}

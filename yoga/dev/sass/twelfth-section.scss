@@ -1,0 +1,66 @@
+.twelfth-section{
+    padding: 80px 0;
+    padding-bottom: 50px;
+    background-color: #f8f2e4;
+
+    &__title{
+        margin-bottom: 65px;
+    }
+
+    &__subtitle{
+        color: #3f3f3f;
+        font-family: "Muller Regular Italic";
+        font-size: 18px;
+        font-weight: 400;
+        text-align: center;
+        margin-bottom: 60px;
+    }
+
+
+    &__image{
+        width: 100%;
+        margin-bottom: 20px;
+        display: block;
+
+        img,source{
+            display: block;
+            margin: 0 auto;
+        }
+    }
+
+    &__item{
+        margin-bottom: 30px;
+
+        &-name{
+            text-align: center;
+            color: #3f3f3f;
+            font-family: "Muller Regular";
+            font-size: 12px;
+            font-weight: 400;
+            margin: 0;
+        }
+    }
+
+    &__send{
+        display: block;
+        color: #ea7231;
+        font-family: "Muller Regular";
+        font-size: 12px;
+        font-weight: 400;
+        text-decoration: underline;
+        width: 100%;
+        text-align: center;
+        margin-top: 5px;
+    }
+}
+
+@media(max-width: 991px){
+    .twelfth-section{
+        padding: 30px 0;
+        padding-bottom: 0;
+
+        &__title{
+            margin-bottom: 50px;
+        }
+    }
+}

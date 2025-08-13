@@ -1,0 +1,9 @@
+.policy-trigger{
+    cursor: pointer;
+    margin-bottom: 15px;
+    transition: .3s;
+
+    &:hover{
+        color: #d60505 !important;
+    }
+}

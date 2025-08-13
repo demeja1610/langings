@@ -1,0 +1,33 @@
+.btn{
+    border-radius: 10px;
+    background-color: #d60505;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.6px;
+    padding: 20px 0;
+    padding-left: 40px;
+    padding-right: 40px;
+    transition: .5s;
+    max-width: 320px;
+
+    &--small{
+        font-size: 14px;
+        padding: 10px 0px;
+        color: #fff !important;
+        padding-right: 15px !important;
+        padding-left: 15px !important;
+    }
+
+    &:hover{
+        box-shadow: inset 0px 0px 10px #fff;
+    }
+}
+
+a.btn{
+
+    &:hover{
+        color: #fff;
+    }
+}

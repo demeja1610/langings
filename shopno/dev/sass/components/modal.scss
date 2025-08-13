@@ -1,0 +1,58 @@
+.modal{
+	width: 100%;
+	position: fixed;
+	top: 50%;
+	left: 50%;
+	transform: translate(-350%, -50%);
+	z-index: 51;
+	box-shadow: 0 5px 10px rgba(0, 1, 1, 0.25);
+	border: 1px solid #c6c6c6;
+	border-radius: 0 14px 0 0;
+	transition: all .3s;
+	
+	&--active{
+		transform: translate(-50%, -50%) !important;
+	}
+	&__close-btn{
+		position: absolute;
+		top: -1px;
+		right: -1px;
+		width: 30px;
+		height: 30px;
+		box-sizing: border-box;
+		border: 1px solid #c6c6c6;
+		border-radius: 50%;
+		margin: 0;
+		padding: 0;
+		background: #fff;
+		cursor: pointer;
+		outline: none;
+		transition: all .3s;
+		z-index: 52;
+		&:before{
+			content: '';
+			position: absolute;
+			top: 50%;
+			left: 50%;
+			transform: translate(-50%,-50%) rotate(-45deg);
+			width: 25px;
+			height: 2px;
+			background-color: #8e8e8e;
+			border-radius: 1px
+		}
+		&:after{
+			content: '';
+			position: absolute;
+			top: 50%;
+			left: 50%;
+			transform: translate(-50%,-50%) rotate(45deg);
+			width: 25px;
+			height: 2px;
+			background-color: #8e8e8e;
+			border-radius: 1px
+		}
+		&:hover{
+			transform: rotate(-90deg);
+		}
+	}
+}

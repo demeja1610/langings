@@ -1,0 +1,63 @@
+.order-call{
+    background-color: transparent;
+    border: 1px solid #c69c6d;
+    display: flex;
+
+    &__tel{
+        color: #ffffff;
+        font-family: "Proxima Nova";
+        font-size: 21px;
+        font-weight: 900;
+        text-decoration: none;
+        padding: 15px 20px;
+        padding-right: 40px;
+
+        &::before, &::after{
+            bottom: 5px !important;
+        }
+
+        &:hover{
+
+            &::before, &::after{
+                width: 45% !important;
+            }
+        }
+    }
+
+    &__order{
+        color: #ffffff;
+        font-family: "Proxima Nova";
+        font-size: 12px;
+        font-weight: 300;
+        line-height: 15px;
+        text-transform: uppercase;
+        border: none;
+        background-color: rgba(#c69c6d, 0.5);
+        padding: 10px;
+        cursor: pointer;
+        min-width: 85px;
+        max-width: 90px;
+        outline: none;
+        transition: .3s;
+        text-align: left;
+
+        &:hover{
+            background: #c69c6d;
+        }
+    }
+}
+
+@media(max-width: 920px){
+    .order-call{
+        flex-direction: column;
+
+        &__order{
+            max-width: unset;
+            text-align: center;
+            
+            br{
+                display: none;
+            }
+        }
+    }
+}

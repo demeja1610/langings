@@ -1,0 +1,61 @@
+// requires
+@import './fonts.scss';
+@import './var.scss';
+@import './mixins.scss';
+@import './animate.scss';
+@import './glightbox.css';
+
+// components
+@import './components/main-header.scss';
+@import './components/logo.scss';
+@import './components/link.scss';
+@import './components/input-text.scss';
+@import './components/order-call-block.scss';
+@import './components/btn.scss';
+@import './components/modal.scss';
+@import './components/overlay.scss';
+@import './components/notification-modal.scss';
+@import './components/main-footer.scss';
+
+// sections
+@import './sections/intro-section.scss';
+@import './sections/advantages-section.scss';
+@import './sections/sale-section.scss';
+@import './sections/statistic-section.scss';
+@import './sections/sertification-section.scss';
+@import './sections/chairinfo-section.scss';
+@import './sections/order-section.scss';
+@import './sections/comparing-section.scss';
+@import './sections/map-section.scss';
+@import './sections/not-found.scss';
+@import './sections/policy-section.scss';
+
+
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Museo Sans Cyrl';
+  line-height: 1;
+}
+
+body{
+  background-color: #fff;
+}
+
+img[data-src], source[data-srcset]{
+  transition: .3s;
+  opacity: 0;
+
+  &.loaded{
+    opacity: 1;
+  }
+}
+
+.no-webp{
+
+  .intro-section{
+    background-image: url(../images/chair-preview-1.png);
+  }
+}

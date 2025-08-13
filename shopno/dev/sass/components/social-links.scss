@@ -1,0 +1,33 @@
+.social-links{
+	display: flex;
+
+	&__item{
+		width: 46px;
+		height: 40px;
+		margin-right: 7px;
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		text-decoration: none;
+		font-size: 24px;
+		background-color: $gray;
+		transition: .3s;
+
+		&-icon{
+			fill: $s4;
+			transition: all .3s;
+		}
+
+		&:last-child{
+			margin-right: 0;
+		}
+
+		&:hover{
+			background-color: $s2;
+			
+			.social-links__item-icon{
+				fill: $s3;
+			}
+		}
+	}
+}

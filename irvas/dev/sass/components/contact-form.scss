@@ -1,0 +1,57 @@
+.contact-form{
+    max-width: 320px;
+    border-radius: 10px;
+    background-color: #ffffff;
+    padding: 20px 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    &__title{
+        color: $text-color-2;
+        text-align: center;
+        font-size: 20px;
+        font-weight: 700;
+        margin-bottom: 5px;
+    }
+    
+    &__subtitle{
+        color: $text-color-2;
+        font-size: 18px;
+        font-weight: 700;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+
+    .input-text{
+        margin-bottom: 15px;
+    }
+
+    &__policy{
+        color: #666;
+        font-size: 14px;
+        font-weight: 300;
+        text-align: center;
+    }
+
+    &__send{
+        margin-bottom: 15px;
+    }
+}
+
+@media(max-width: 578px){
+    .contact-form{
+        padding: 10px 20px;
+    }
+}
+
+@media(max-width: 350px){
+    .contact-form{
+        
+        
+        .btn{
+            width: 100%;
+            padding: 15px 20px;
+        }
+    }
+}

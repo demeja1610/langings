@@ -1,0 +1,48 @@
+.title {
+  color: $text-color-2;
+  text-align: center;
+  font-size: 30px;
+  font-weight: 700;
+  text-transform: uppercase;
+  position: relative;
+
+  &::before {
+    content: "";
+    width: 170px;
+    height: 2px;
+    position: absolute;
+    bottom: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 50%;
+  }
+
+  &--dark {
+
+    &::before {
+      background: #ffffff;
+      background: linear-gradient(
+        90deg,
+        rgba($site-color, 0) 0%,
+        rgba($site-color, 1) 50%,
+        rgba($site-color, 0) 100%
+      );
+      background-color: $site-color;
+    }
+  }
+
+  &--light {
+    color: #ffffff;
+
+    &::before {
+      background: #ffffff;
+      background: linear-gradient(
+        90deg,
+        rgba(#ffffff, 0) 0%,
+        rgba(#ffffff, 1) 40%,
+        rgba(#ffffff, 1) 60%,
+        rgba(#ffffff, 0) 100%
+      );
+    }
+  }
+}

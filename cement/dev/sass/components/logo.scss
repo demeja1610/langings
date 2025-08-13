@@ -1,0 +1,45 @@
+.logo{
+  display: flex;
+  text-decoration: none;
+  align-items: center;
+
+  &__image{
+    fill: $sc2;
+    margin-right: 15px;
+  }
+
+  span{
+    color: $sc2;
+    font-size: 20px;
+    font-weight: 800;
+    line-height: 22px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+
+    small{
+      display: block;
+      color: #969696;
+      font-size: 11px;
+      font-weight: 300;
+      line-height: 12px;
+      letter-spacing: normal;
+    }
+  }
+}
+
+@media(max-width:950px){
+  .logo{
+
+    &__image{
+      display: none;
+    }
+
+    span{
+
+      small{
+        color: #000;
+        font-weight: 500;
+      }
+    }
+  }
+}

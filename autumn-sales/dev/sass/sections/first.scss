@@ -1,0 +1,96 @@
+.first{
+    background-color: #ffd426;
+    padding-top: 276px;
+    position: relative;
+    overflow-x: hidden;
+    padding-bottom: 95px;
+    background-image: url(../images/webp/cleats-yellow.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    overflow: hidden;
+    
+    .parallax{
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%) !important;
+        width: 100%;
+        height: 100%;
+    }
+
+    >.container{
+        z-index: 1;
+        position: relative;
+    }
+
+    &__deco{
+        position: absolute;
+
+        &--1{
+            top: 0;
+            left: 0;
+        }
+
+        &--2{
+            top: 0;
+            right: 9.635417%;
+        }
+
+        &--3{
+            bottom: 0;
+            left: 16.145833%;
+        }
+
+        &--4{
+            bottom: 20px;
+            right: 0;
+        }
+    }
+
+    .row{
+        position: relative;
+        display: flex;  
+        flex-direction: column;
+        align-items: center;
+        z-index: 2;
+    }
+
+    &__mass-sale{
+        margin-bottom: 25px;
+        
+        img, source{
+            width: 100%;
+            height: auto;
+        }
+    }
+
+    &__city{
+        background-color: #008aff;
+        padding: 0 15px;
+        box-shadow: 3px 3px 0px rgba(0,0,0,0.2);
+        font-size: 24px;
+        font-weight: 500;
+        letter-spacing: 0.6px;
+        color:#fff;
+        text-align: center;
+        transform: rotate(-5deg);
+        margin-bottom: 100px;
+    }
+
+    &__desc{
+        text-align: center;
+        color: #101010;
+        font-size: 16px;
+        font-weight: 500;
+        line-height: 22px;
+        margin-bottom: 45px;
+
+        span{
+            font-weight: 900;
+        }
+    }
+}
+
+@media(max-width: 992px){
+
+}

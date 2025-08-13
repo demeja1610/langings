@@ -1,0 +1,32 @@
+.order-call{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  position: relative;
+  max-width: 240px;
+  min-width: 240px;
+
+  &__phone{
+    color: $text-color-2;
+    font-size: 23px;
+    font-weight: 700;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-grow: 1;
+    margin-bottom: 5px;
+
+    &-icon{
+      transition:all .3s;
+      fill: #2b2b2b;
+      margin-right: 15px;
+    }
+  }
+
+  &__btn{
+    color: $site-color-light;
+    font-size: 15px;
+    text-align: right;
+  }
+}

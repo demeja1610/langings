@@ -1,0 +1,107 @@
+$main-color: #f50049;
+
+@import 'fonts.scss';
+@import 'container.scss';
+@import 'main-header.scss';
+@import 'main-nav.scss';
+@import 'logo.scss';
+@import 'phone-link.scss';
+@import 'btn.scss';
+@import 'main-footer.scss';
+@import 'overlay.scss';
+@import 'modal.scss';
+@import 'input-text.scss';
+@import 'title.scss';
+@import 'first-section.scss';
+@import 'our-cakes.scss';
+@import 'slider.scss';
+@import 'individual-order.scss';
+@import 'subtitle.scss';
+@import 'pick-filling.scss';
+@import 'pick-size.scss';
+@import 'pick-deco.scss';
+@import 'testimonials.scss';
+@import 'about-us.scss';
+@import 'socials.scss';
+@import 'main-quote.scss';
+@import 'advantages.scss';
+@import 'how-to.scss';
+@import 'contacts.scss';
+@import 'textarea.scss';
+@import 'main-footer.scss';
+@import 'copy.scss';
+@import 'overlay.scss';
+@import 'modal.scss';
+@import 'privacy-policy.scss';
+
+
+
+
+
+*{
+  font-family: Circe;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.dn{
+  display: none;
+}
+
+.df{
+  display: flex !important;
+}
+
+body{
+  background-color: #fbebea;
+  overflow-x: hidden;
+  transition: 0.3s;
+}
+
+@keyframes fadeOut{
+  0% {opacity: 1;}
+  100% {opacity: 0;}
+}
+
+@keyframes fadeIn{
+  0% {opacity: 0;}
+  100% {opacity: 1;}
+}
+
+*::-webkit-scrollbar {
+  width: 10px;
+}
+ 
+*::-webkit-scrollbar-thumb {
+  width: 5px;
+  background-color: #f50049;
+  outline: 1px solid slategrey;
+  border-radius: 10px;
+}
+
+img, source{
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+._dev_{
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 100px;
+  height: 100px;
+  background-color: $main-color;
+  color: white;
+  font-size: 50px;
+  border: none;
+  border-radius: 50%;
+  outline: none;
+  transition: .3s;
+  cursor: pointer;
+  
+  &:hover{
+    box-shadow: 0px 0px 15px $main-color;
+  }
+}

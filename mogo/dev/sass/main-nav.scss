@@ -1,0 +1,185 @@
+.main-nav{
+    display: flex;
+    transition: .5s;
+    width: 100%;
+    justify-content: space-between;
+
+    &__list{
+        list-style: none;
+        display: flex;
+    }
+
+    &__item{
+        display: flex;
+        align-items: center;
+    }
+
+    &__link{
+        padding: 0 28px;
+        color: $white;
+        font-size: 14px;
+        font-weight: 400;
+        text-transform: uppercase;
+        text-decoration: none;
+        transition: .3s;
+        display: block;
+        position: relative;
+        text-align: center;
+
+        &::before, &::after{
+            content:"";
+            width: 0;
+            height: 3px;
+            background-color: $yellow;
+            position: absolute;
+            bottom: -10px;
+            transition: .3s;
+        }
+        
+        &::before{
+            left: 50%;
+            transform: translateX(-98%);
+        }
+
+        &::after{
+            right: 50%;
+            transform: translateX(98%);
+        }
+
+        &:hover{
+            color: $yellow;
+
+            &::before, &::after{
+                width: 50%;
+            }
+        }
+    }
+
+    &.active{
+        transform: translateX(0) !important;
+    }
+
+    &__toggler{
+        width: 30px;
+        height: 30px;
+        background-color: transparent;
+        border: none;
+        position: fixed;
+        top: 30px;
+        right: 20px;
+        transform: translateY(-50%);
+        outline: none;
+        display: none;
+        z-index: 2;
+        cursor: pointer;
+        transition: .3s;
+
+        &::before, &::after{
+            content:"";
+            background-color: $white;
+            height: 3px;
+            border-radius: 6px;
+            position: absolute;
+            right: 0;
+            transition: .3s;
+        }
+
+        &::before{
+            top: 10px;
+            width: 100%;
+        }
+
+        &::after{
+            bottom: 10px;
+            width: 70%;
+        }
+
+        &.active{
+            transform: translateY(-50%) rotate(90deg);
+        }
+
+        &.scrolled{
+
+            &::before, &::after{
+                background-color: $pink;
+            }
+        }
+    }
+}
+
+@media(min-width: 1921px){
+    .main-nav{
+    
+        &__link{
+            padding: 0 1.458333vw;
+            font-size: 1.4vh;
+    
+            &::before, &::after{
+                height: .3vh;
+                bottom: -1vh;
+            }
+        }
+    }
+}
+
+@media(max-width: 720px){
+    .main-nav{
+        position: fixed;
+        height: 100%;
+        width: 250px;
+        top: 0;
+        left: 0;
+        flex-direction: column;
+        align-items: center;
+        padding-top: 50px;
+        background-color: $yellow;
+        transform: translateX(-100%);
+        justify-content: flex-start;
+        z-index: 3;
+
+        .main-header__logo{
+            margin-left: 0;
+        }
+
+        .main-header__logo{
+            color: $pink;
+            margin-bottom: 30px;
+        }
+        
+        &__list{
+            width: 100%;
+            flex-direction: column;
+        }
+
+        &__item{
+            width: 100%;
+        }
+
+        &__link{
+            color: $pink;
+            padding: 20px 0;
+            width: 100%;
+            text-align: center;
+            font-size: 18px;
+
+            &:hover{
+                background-color: $pink;
+                color: $yellow;
+            }
+        }
+
+        &__toggler{
+            display: block;
+        }
+    }
+
+    .category, .page-template, body.single{
+    
+        .main-nav__toggler{
+            
+            &::before, &::after{
+                background-color: $pink;
+            }
+        }
+    }
+}

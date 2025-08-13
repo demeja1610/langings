@@ -1,0 +1,47 @@
+.not-found{
+  height: 100%;
+  
+  .container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  &__image{
+    display: block;
+    width: 400px;
+    max-height: 400px;
+    margin-bottom: 25px;
+  }
+
+  &__text{
+    font-size: 25px;
+    margin-bottom: 15px;
+    text-align: center;
+  }
+
+  &__link{
+    text-decoration: none;
+    padding: 10px 20px;
+    margin-bottom: 25px;
+  }
+
+  &__img{
+    width: 100%;
+    height: auto;
+  }
+}
+
+@media(max-width: 470px){
+  .not-found{
+    
+    &__image{
+      max-width: 400px;
+      width: 100%;
+    }
+
+    &__text{
+      font-size: 20px;
+    }
+  }
+}

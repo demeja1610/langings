@@ -1,0 +1,84 @@
+.splide{
+
+  &__list{
+
+    .item {
+      outline: none;
+    }
+  }
+
+  &__pagination{
+    display: flex;
+
+    li{
+      margin-right: 5px;
+
+      &:last-child{
+        margin-right: 0;
+      }
+    }
+
+    &__page{
+      width: 10px;
+      height: 10px;
+      border-radius: 3px;
+      background-color: #d0d0d0 !important;
+      margin-right: 3px;
+      cursor: pointer;
+      transition: 0.3s;
+      outline: none !important;
+      border: none;
+      outline: none;
+      
+      &:last-child {
+        margin-right: 0;
+      }
+      
+      &.is-active {
+        background-color: #71f6eb !important;
+      }
+    }
+  }
+
+  &__arrow{
+    width: 53px;
+    height: 53px;
+    box-shadow: 3px 7px 11px rgba($s5, 0.1);
+    border-radius: 3px;
+    background-color: #ffffff !important;
+    transition: 0.3s;
+    border: none;
+    cursor: pointer;
+    margin-right: 29px;
+    outline: none;
+    position: relative;
+
+    &:last-child {
+      margin-right: 0;
+    }
+
+    svg{
+      transition: all .3s;
+      fill: $black;
+      opacity: 0.3;
+      width: 25px;
+      height: 25px;
+    }
+
+    &:hover {
+      box-shadow: 2px 6px 11px rgba($s5, 0.1);
+      background-color: $s2 !important;
+
+      svg{
+        opacity: 1;
+      }
+    }
+
+    &--prev{
+      
+      svg{
+        transform: rotate(180deg);
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+.page-header{
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	background-color: $s4;
+	padding-top: 10px;
+	padding-bottom: 10px;
+	z-index: 12;
+	transition: .3s;
+}
+
+@media(max-width:1140px){
+	.page-header{
+		padding: 15px;
+	}
+}

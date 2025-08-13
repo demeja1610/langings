@@ -1,0 +1,137 @@
+.delivery{
+    padding: 80px 0;
+
+    &__title{
+        color: #292929;
+        font-family: "Gotham Pro";
+        font-size: 20px;
+        font-weight: 700;
+        text-transform: uppercase;
+        text-align: center;
+        margin-bottom: 50px;
+    }
+
+    &__wrapper{
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    &__item{
+        width: 32%;
+        margin-right: 2%;
+        border: 2px solid #fc0;
+        padding: 10px;
+        border-radius: 3px;
+        padding-bottom: 60px;
+        position: relative;
+        transition: .3s;
+        margin-bottom: 2%;
+
+        &:hover{
+            transform: scale(1.03);
+        }
+
+        &-image{
+            width: 100%;
+            margin-bottom: 15px;
+            display: block;
+
+            img, source{
+                width: 100%;
+                height: auto;
+            }
+        }
+
+        &-title{
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        &-advantage{
+            margin-bottom: 5px;
+            padding-left: 20px;
+            position: relative;
+            line-height: 1;
+
+            &::before{
+                content: "";
+                position: absolute;
+                top: 5px;
+                left: 0;
+                width: 10px;
+                height: 2px;
+                background-color: #fc0;
+                border-radius: 2px;
+            }
+        }
+
+        &-desc{
+            margin-bottom: 20px;
+        }
+
+        &-conditions{
+            margin-top: 20px;
+            list-style: none;
+        }
+
+        &-condition{
+            position: relative;
+            padding-left: 20px;
+            line-height: 1;
+            margin-bottom: 8px;
+
+            &:last-child{
+                margin-bottom: 0;
+            }
+
+            &::before{
+                content: "";
+                width: 7px;
+                height: 7px;
+                position: absolute;
+                left: 0;
+                top: 5px;
+                background-color: #fc0;
+                border-radius: 50%;
+            }
+        }
+
+        &:last-child{
+            margin-right: 0;
+        }
+    }
+
+    &__more{
+        position: absolute;
+        bottom: 10px;
+        left: 50%;
+        transform: translateX(-50%);
+        border: 2px solid #fc0;
+        background-color: #fc0;
+
+        &:hover{
+            background-color: #fff;
+            color: #292929;
+        }
+    }
+}
+
+@media(max-width: 992px){
+    .delivery{
+
+        &__item{
+            width: 48%;
+        }
+    }
+}
+
+@media(max-width: 576px){
+    .delivery{
+
+        &__item{
+            width: 100%;
+            margin-right: 0;
+        }
+    }
+}

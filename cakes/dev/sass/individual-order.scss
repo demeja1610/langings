@@ -1,0 +1,287 @@
+.individual-order{
+
+  &__title{
+    text-align: center;
+    color: #2d2829;
+    font-family: "Playfair Display";
+    font-size: 40px;
+    font-weight: 700;
+    letter-spacing: 0.06px;
+  }
+
+  &__subtitle{
+    font-size: 35px;
+    font-weight: 400;
+    margin-bottom: 50px;
+    margin-top: 10px;
+  }
+
+  &__step{
+    width: 100%;
+    box-shadow: 0 5px 13px 1px rgba(163, 6, 60, 0.1);
+    background-color: #ffffff;
+    margin-bottom: 35px;
+    padding: 75px 80px;
+
+    &-title{
+      color: #f50049;
+      font-family: "Playfair Display";
+      font-size: 27px;
+      font-weight: 700;
+      line-height: 29.96px;
+      letter-spacing: 0.05px;
+      margin-right: 80px;
+
+      pre{
+        display: none;
+      }
+    }
+
+    &-number{
+      display: block;
+      color: #f50049;
+      font-family: "Playfair Display";
+      font-size: 58px;
+      font-weight: 700;
+      line-height: 58px;
+      letter-spacing: 0.04px;
+      margin-bottom: 10px;
+    }
+
+    &:last-child{
+      margin-bottom: 0;
+    }
+  }
+
+  &__choice{
+
+    &-title{
+      color: #2d2829;
+      font-family: "Playfair Display";
+      font-size: 27px;
+      font-weight: 700;
+      line-height: 65.96px;
+      letter-spacing: 0.04px;
+      margin-bottom: 20px;
+    }
+
+    &-name{
+      color: #f50049;
+      font-family: "Intro Script R - H 2 Base";
+      font-size: 27px;
+      font-weight: 400;
+      line-height: 30px;
+      margin-bottom: 20px;
+    }
+
+    &-picked{
+      border: none;
+      background-color: transparent;
+      border-bottom: 1px solid #c1b0af;
+      color: #2d2829;
+      font-family: Circe;
+      font-size: 18px;
+      font-weight: 400;
+      line-height: 30px;
+    }
+
+    &-order{
+      width: 226px;
+      height: 51px;
+
+      &:disabled{
+        opacity: 0.5;
+        cursor: default;
+
+        &::before{
+          display: none;
+        }
+
+        &:hover{
+          background-color: $main-color;
+        }
+      }
+    }
+
+    &-item{
+      display: flex;
+      flex-direction: column;
+
+      &--small{
+        max-width: 140px;
+      }
+    }
+
+    .wrapper{
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+  }
+}
+
+@media(max-width: 1180px){
+  .individual-order{
+
+    &__title{
+      font-weight: 700;
+    }
+
+    &__subtitle{
+      margin-top: 5px;
+      font-size: 26px;
+    }
+
+    &__step{
+      padding: 40px 45px;
+
+      &-title{
+        font-size: 18px;
+        line-height: 18px;
+      }
+
+      &-number{
+        font-size: 36px;
+        margin-bottom: 5px;
+        line-height: 36px;
+      }
+    }
+  }
+}
+
+@media(max-width: 1070px){
+  .individual-order{
+
+    &__choice{
+
+      &-picked{
+        text-align: center;
+        height: 30px;
+        border: 1px solid #dddddd;
+        border-radius: 15px;
+        padding: 5px;
+        font-size: 16px;
+        line-height: 16px;
+      }
+
+      &-order{
+        width: 160px;
+        height: 43px;
+      }
+
+      &-name{
+        margin-bottom: 10px;
+      }
+
+      &-item{
+        margin-right: 10px;
+      }
+
+      .wrapper{
+        align-items: flex-end;
+      }
+    }
+  }
+}
+
+@media(max-width: 920px){
+  .individual-order{
+
+    &__step{
+
+      &-title{
+        margin-right: 20px;
+      }
+    }
+  }
+}
+
+@media(max-width: 890px){
+  .individual-order{
+
+    &__choice{
+
+      .wrapper{
+        flex-wrap: wrap;
+
+      }
+
+      &-order{
+        margin: 0 auto;
+      }
+
+      &-picked{
+        margin-bottom: 10px;
+      }
+    }
+  }
+}
+
+@media(max-width: 760px){
+  .individual-order{
+
+    &__title{
+      font-size: 28px;
+    }
+
+    &__step{
+
+      &-title{
+        display: flex;
+        align-items: flex-end;
+
+        br{
+          display: none;
+        }
+
+        pre{
+          display: inline;
+        }
+      }
+
+      &-number{
+        margin-bottom: 0;
+        margin-right: 10px;
+      }
+    }
+
+    &__choice{
+      
+      &-name{
+        text-align: center;
+        
+      }
+
+      .wrapper{
+        flex-direction: column;
+        align-items: center;
+      }
+
+      &-item{
+        width: 100%;
+        max-width: 450px;
+
+      }
+
+      &-order{
+        margin-top: 20px;
+        width: 100%;
+        max-width: 226px;
+      }
+    }
+  }
+}
+
+@media(max-width: 670px){
+
+  .individual-order{
+
+    &__step{
+      padding: 20px;
+
+      &-title{
+        margin-bottom: 20px;
+      }
+    }
+  }
+}

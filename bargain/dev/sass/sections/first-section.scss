@@ -1,0 +1,102 @@
+.first-section{
+    background-image: url(../images/webp/persefona.webp);
+    background-repeat: no-repeat;
+    background-position: bottom right;
+    background-size: cover;
+    padding: 100px 0;
+
+    &__title{
+        color: #ffffff;
+        font-family: "Proxima Nova";
+        font-size: 56px;
+        font-weight: 900;
+        text-transform: uppercase;
+        margin-bottom: 35px;
+    }
+
+    &__desc{
+        display: block;
+        color: #ffffff;
+        font-family: "Proxima Nova";
+        font-size: 16px;
+        font-weight: 300;
+        line-height: 24.3px;
+        position: relative;
+        max-width: 390px;
+        word-wrap: break-word;
+        position: relative;
+        margin-bottom: 35px;
+
+        &::before{
+            content: "";
+            width: 1px;
+            height: 100%;
+            position: absolute;
+            top: 0;
+            left: -20px;
+            background-color: #c69c6d;
+        }
+    }
+}
+
+@media(max-width: 920px){
+    .first-section{
+        min-height: unset;
+        padding-top: 70px;
+        padding-left: 10px;
+        padding-right: 10px;
+        background-position: bottom right -200px;
+    }
+}
+
+@media(max-width: 675px){
+    .first-section{
+
+        &__title{
+            text-align: center;
+        }
+
+        &__desc{
+            display: block;
+            text-align: center;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        &__consult{
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+    }
+}
+
+@media(max-width: 675px){
+    .first-section{
+
+        &__consult{
+            padding: 15px;
+            font-size: 20px;
+        }
+    }
+}
+
+@media(max-width: 480px){
+    .first-section{
+
+        &__title{
+            font-size: 35px;
+        }
+    }
+}
+
+
+@media(max-width: 370px){
+    .first-section{
+
+        &__title{
+            font-size: 30px;
+        }
+    }
+}
+

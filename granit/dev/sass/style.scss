@@ -1,0 +1,136 @@
+// require
+@import 'toastify.css';
+
+@import 'btn.scss';
+@import 'fonts.scss';
+@import 'container.scss';
+@import 'main-header.scss';
+@import 'logo.scss';
+@import 'main-nav.scss';
+@import 'order-call.scss';
+@import 'fast-delivery.scss';
+@import 'always-in-stock.scss';
+@import 'shop.scss';
+@import 'product.scss';
+@import 'advantages.scss';
+@import 'popular.scss';
+@import 'services.scss';
+@import 'map.scss';
+@import 'main-footer.scss';
+@import 'contacts-pane.scss';
+@import 'overlay.scss';
+@import 'modal.scss';
+@import 'input-text.scss';
+@import 'to-top.scss';
+@import 'delivery.scss';
+@import 'privacy-policy.scss';
+@import 'policy.scss';
+@import 'not-found.scss';
+@import 'notification-modal.scss';
+
+
+*{
+  font-family: "Gotham Pro";
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  min-height: 100vh;
+  height: 100%;
+}
+
+img[data-src], source[data-srcset]{
+  opacity: 0;
+  transition: .3s;
+  
+  &.loaded{
+    opacity: 1;
+  }
+}
+.no-webp{
+
+  .fast-delivery{
+    background-image: url(../images/fast-delivery-bg.png);
+  }
+}
+
+.dn{
+  display: none;
+}
+
+.active-overlay{
+  overflow: hidden;
+}
+
+.toastify{
+  background: #fff;
+  color: #000;
+  min-width: 300px;
+  padding-right: 30px;
+
+  &.success{
+    background: linear-gradient(to right, #00b09b, #96c93d);
+    color: #fff;
+  }
+
+  &.error{
+    background: linear-gradient(to right, #ED213A, #93291E);
+    color: #fff;
+  }
+
+  .toast-close{
+    position: absolute;
+    top: 50%;
+    right: 3px;
+    transform: translateY(-50%);
+  }
+}
+
+@keyframes fadeOut{
+  0% {opacity: 1;}
+  100% {opacity: 0;}
+}
+
+@keyframes fadeIn{
+  0% {opacity: 0;}
+  100% {opacity: 1;}
+}
+
+*::-webkit-scrollbar {
+  width: 10px;
+}
+ 
+*::-webkit-scrollbar-thumb {
+  width: 5px;
+  background-color: #ffd200;
+  outline: 1px solid slategrey;
+  border-radius: 10px;
+}
+
+@media(max-width: 1024px){
+  section{
+    padding-left: 25px !important;
+    padding-right: 25px !important;
+  }
+}
+
+@media(max-width: 1023px){
+  body{
+    
+    &.active-menu{
+      
+      .main-header{
+        transform: translateX(0);
+      }
+    }
+  }
+}
+
+@media(max-width: 375px){
+  section{
+    padding-left: 10px !important;
+    padding-right: 10px !important;
+  }
+}

@@ -1,0 +1,64 @@
+.third-section{
+    padding-top: 50px;
+    padding-bottom: 55px;
+    background-color: #f5f5f5;
+
+    &__title{
+        color: #000000;
+        font-family: "Chift Display";
+        font-size: 40px;
+        font-weight: 700;
+        line-height: 40px;
+        text-transform: uppercase;
+        text-align: center;
+        margin-bottom: 25px;
+    }
+
+    &__subtitle{
+        color: #3a5896;
+        font-family: "Playfair Display";
+        font-size: 30px;
+        font-weight: 700;
+        font-style: italic;
+        line-height: 27px;
+        text-align: center;
+        margin-bottom: 50px;
+    }
+}
+
+@media(max-width: 768px){
+    .third-section{
+       padding-bottom: 0;
+
+    }
+}
+
+@media(max-width: 650px){
+    .third-section{
+        padding: 50px 25px 0 25px;
+
+        &__title{
+            margin-bottom: 5px;
+        }
+
+        &__subtitle{
+            margin-bottom: 10px;
+        }
+
+        .advantages{
+        }
+    }
+}
+
+@media(max-width: 500px){
+    .third-section{
+       
+        &__title{
+            font-size: 25px;
+        }
+
+        &__subtitle{
+            font-size: 20px;
+        }
+    }
+}

@@ -1,0 +1,20 @@
+.logo{
+	display: inline-block;
+	text-decoration: none;
+	color: $black;
+	font-size: 17px;
+	font-weight: 700;
+	line-height: 28px;
+	text-transform: uppercase;
+	letter-spacing: 1.02px;
+	text-shadow: 0 0 2px rgba($s3, 0.75);
+	border: 6px solid $s3;
+	padding: 4px 4px 0px 8px;
+	transition: .3s;
+
+	&>span{
+		color: $s2;
+		font-size: 21px;
+		letter-spacing: 1.26px;
+	}
+}

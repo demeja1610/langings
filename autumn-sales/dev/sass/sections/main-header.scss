@@ -1,0 +1,33 @@
+.main-header{
+    position: fixed;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 5;
+    width: 100%;
+    transition: 0.5s;
+
+    &--light{
+        background-color: #fff;
+    }
+}
+
+@media(max-width: 992px){
+    .main-header{
+        z-index: 11;
+        position: fixed;
+        top: 0px;
+        left: 0;
+        width: 300px;
+        height: 100vh;
+        background-color: #fff;
+        padding-top: 10px;
+        transform: translate(-100%,0);
+    }
+}
+
+@media(max-width: 380px){
+    .main-header{
+        width: 100%;
+    }
+}

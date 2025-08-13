@@ -1,0 +1,143 @@
+.about-us {
+  padding-top: 70px;
+  padding-bottom: 70px;
+	background-color: #f8fafa;
+	
+  &__subtitle {
+    margin-bottom: 70px;
+	}
+
+	.wrapper {
+    display: flex;
+		flex-wrap: wrap;
+		justify-content: center;
+	}
+	
+  &__slider {
+    width:400px;
+
+		.splide{
+
+			&__pagination{
+				padding-top: 25px;
+				justify-content: center;
+      }
+		}
+	}
+	
+  &__desc {
+    color: $gray;
+    font-family: Raleway;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 28px;
+    letter-spacing: 0.8px;
+		margin-bottom: 29px;
+		
+    &-wrapper {
+      width: 50%;
+      padding-left: 155px;
+    }
+
+    &-title, &-subtitle {
+      color: $gray;
+      font-family: Merriweather, serif;
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 28px;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      margin-bottom: 18px;
+		}
+		
+    &-subtitle {
+      font-size: 17px;
+      letter-spacing: 1.02px;
+      margin-bottom: 13px;
+    }
+  }
+}
+
+@media (max-width: 1140px) {
+  .about-us {
+
+    &__subtitle {
+      margin-bottom: 50px;
+    }
+
+    &__desc-wrapper {
+      padding-left: 40px;
+    }
+  }
+}
+
+@media (max-width: 950px) {
+  .about-us {
+
+    &__subtitle {
+      margin-bottom: 50px;
+    }
+
+    &__slider{
+      width: 300px;
+
+      .item{
+        width: 300px;
+      }
+    }
+
+    &__desc{
+      font-size: 16px;
+      line-height: 18px;
+      margin-bottom: 15px;
+
+      &-title, &-subtitle{
+        font-size: 16px;
+        line-height: 16px;
+        margin-bottom: 10px;
+      }
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .about-us {
+
+    &__slider{
+      margin-bottom: 25px;
+    }
+
+    &__desc-wrapper{
+      width: 100%;
+      text-align: center;
+      padding: 0 100px;
+    }
+  }
+}
+
+@media (max-width: 650px) {
+  .about-us {
+    padding-top: 30px;
+    padding-bottom: 30px;
+
+    &__subtitle{
+      margin-bottom: 30px;
+    }
+
+    &__desc-wrapper{
+      width: 100%;
+      text-align: center;
+      padding: 0;
+    }
+
+    &__slider{
+
+      .owl{
+
+        &-dots{
+          padding-top: 15px;
+        }
+      }
+    }
+  }
+}

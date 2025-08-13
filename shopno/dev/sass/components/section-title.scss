@@ -1,0 +1,19 @@
+.section-title{
+	width: 100%;
+	color: darken($gray, 20%);
+	font-size: 38px;
+	font-weight: 700;
+	line-height: 28px;
+	letter-spacing: 2.28px;
+	display: block;
+	text-align: center;
+	text-transform: uppercase;
+	margin-bottom: 10px;
+}
+
+@media(max-width: 650px){
+	.section-title{
+		font-size: 28px;
+		margin-bottom: 5px;
+	}
+}

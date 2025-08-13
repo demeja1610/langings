@@ -1,0 +1,31 @@
+.btn{
+    color: #ffffff;
+    font-family: "Proxima Nova";
+    font-size: 22px;
+    font-weight: 700;
+    text-transform: uppercase;
+    background-color: transparent;
+    border: none;
+    background: rgb(102,65,189);
+    background: linear-gradient(90deg, rgba(102,65,189,1) 0%, rgba(129,89,191,1) 100%);
+    padding: 25px;
+    background-position: center right;
+    cursor: pointer;
+    transition: .3s;
+    outline: none;
+
+    &:hover{
+        color: #c69c6d;
+        transform: scale(1.05);
+    }
+}
+
+a.btn{
+    display: inline-block;
+}
+
+@media(max-width: 380px){
+    .btn{
+        background-position: center center;
+    }
+}

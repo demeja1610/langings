@@ -1,0 +1,19 @@
+.shop{
+  display: flex;
+  flex-wrap: wrap;
+  // justify-content: center;
+}
+
+@media(max-width: 1000px){
+
+  .shop{
+    padding: 0 calc(50% - 320px);
+  }
+}
+
+@media(max-width: 670px){
+
+  .shop{
+    padding: 0 calc(50% - 150px);
+  }
+}

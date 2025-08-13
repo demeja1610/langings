@@ -1,0 +1,12 @@
+<?php
+	require_once('./header.php');
+	require_once('./sections/intro.php');
+	require_once('./sections/about-us.php');
+	require_once('./sections/features.php');
+	require_once('./sections/services.php');
+	require_once('./sections/team.php');
+	require_once('./sections/testimonial.php');
+	require_once('./sections/partners.php');
+	require_once('./sections/contacts.php');
+	require_once('./footer.php');
+?>

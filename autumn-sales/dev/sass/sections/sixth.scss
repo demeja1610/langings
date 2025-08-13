@@ -1,0 +1,122 @@
+.sixth{
+    position: relative;
+    background-color: #ffd52a;
+    padding: 70px 0;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    >.container{
+        position: relative;
+        z-index: 2;
+    }
+
+    &__deco{
+        position: absolute;
+
+        &--1{
+            top: 0;
+            left: 0;
+        }
+
+        &--2{
+            top: 0;
+            right:8.33333%;
+        }
+
+        &--3{
+            bottom: 0;
+            left: 18%;
+        }
+
+        &--4{
+            bottom: 0px;
+            right: 8.854167%;
+        }
+    }
+    
+    &__title{
+        margin-bottom: 60px;
+        font-size: 36px;
+        font-weight: 400;
+        text-transform: uppercase;
+        letter-spacing: 0.9px;
+
+        &::before{
+            background-color: #fff !important;
+        }
+    }
+
+    &__desc{
+        font-size: 16px;
+        font-weight: 300;
+        line-height: 20px;
+        letter-spacing: 0.4px;
+        margin-bottom: 90px;
+    }
+
+    &__ad{
+        min-width: 120px;
+        max-width: 120px;
+
+        &-wrapper{
+            width: 100%;
+            margin: 0;
+            margin-bottom: 60px;
+            padding: 0 10px;
+        }
+        
+        &-image{
+            
+            &-wrapper{
+                margin-bottom: 30px;
+                width: 100%;
+                height: 70px;
+                align-items: center;
+                background-color: #fff;
+                display: flex;
+                justify-content: center;
+            }
+        }
+
+        &-name{
+            text-align: center;
+            font-size: 16px;
+            font-weight: 500;
+            letter-spacing: 0.4px;
+        }
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media(max-width: 1199px){
+    .sixth{
+        padding: 50px 0;
+    }
+}
+
+@media(max-width: 992px){
+    .sixth{
+
+        &__ad{
+            width: 30%;
+            max-width: unset;
+            margin-bottom: 20px;
+
+            &-wrapper{
+                flex-wrap: wrap;
+            }
+        }
+    }
+}
+
+@media(max-width: 576px){
+    .sixth{
+
+        &__ad{
+            width: 47%;
+        }
+    }
+}

@@ -1,0 +1,147 @@
+.contacts{
+	position: relative;
+	padding-top: 70px;
+	padding-bottom: 70px;
+	display: flex;
+	justify-content: center;
+	flex-wrap: wrap;
+	background-position: bottom center;
+
+	&::after{
+		content: "";
+		width: 100%;
+		height: 100%;
+		top: 0;
+		left: 0;
+		position: absolute;
+		background-color: $white;
+		opacity: 0.67;
+	}
+
+	&__form{
+		position: relative;
+		z-index: 1;
+		margin-right: 25px;
+		display: flex;
+		flex-direction: column;
+		box-shadow: 0 0 30px rgba($s5, 0.2);
+		background-color: rgba($s6, 0.7);
+		padding: 40px 35px;
+		flex-grow: 1;
+		max-width: 650px;
+
+		.btn{
+			width: 260px;
+			padding: 20px 40px;
+			line-height: 18px;
+		}
+	}
+
+	&__adress{
+		padding: 30px 20px 20px 20px;
+		color: $s4;
+		position: relative;
+		z-index: 1;
+		display: flex;
+		flex-direction: column;
+		box-shadow: 0 0 30px rgba($s5, 0.2);
+		background-color: rgba($s6, 0.7);
+
+		&-tel, &-line{
+			font-family: Raleway, sans-serif;
+			font-size: 15px;
+			font-weight: 400;
+			line-height: 24px;
+		}
+
+		&-fax{
+			margin-bottom:35px;
+		}
+
+		&-link{
+			text-decoration: none;
+			color: inherit;
+			transition: .3s;
+			font-size: 15px;
+			font-weight: 400;
+			font-family: Raleway, sans-serif;
+			line-height: 24px;
+			
+			&:hover{
+				color:darken(rgb(109, 246, 235),30%);
+			}
+		}
+
+		&-map{
+			margin-top: auto;
+			width: 455px;
+		}
+	}
+}
+
+@media(max-width:950px){
+	.contacts{
+		padding-top: 40px;
+		padding-bottom: 40px;
+		flex-direction: column;
+		align-items: center;
+		
+		&__form{
+			width: 100%;
+			margin-right: 0;
+			order: 1;
+			max-width: unset;
+		}
+
+		&__adress{
+			margin-bottom: 20px;
+			width: 100%;
+			flex-direction: row;
+			flex-wrap: wrap;
+
+			&-line, &-tel, &-link{
+				width: 50%;
+				padding: 0 15px;
+				margin-bottom: 10px;
+			}
+
+			&-map{
+				width: 100%;
+
+				img,source{
+					width: 100%;
+					height: auto;
+				}
+			}
+		}
+	}
+}
+
+@media (max-width:650px){
+	.contacts{
+		
+		&__adress{
+			flex-direction: column;
+
+			&-line, &-tel, &-link{
+				width: 100%;
+				padding: 0 15px;
+				margin-bottom: 10px;
+			}
+		}
+	}
+}
+
+@media (max-width:450px){
+	.contacts{
+		
+		&__form{
+			padding: 15px;
+
+			.btn{
+				width: 100%;
+				padding: 10px 20px;
+			}
+		}
+	}
+}

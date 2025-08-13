@@ -1,0 +1,162 @@
+.popular{
+  padding: 80px 0;
+
+  &__title{
+    margin-bottom: 60px;
+    text-align: center;
+    color: #292929;
+    font-family: "Gotham Pro";
+    font-size: 20px;
+    font-weight: 700;
+    text-transform: uppercase;
+  }
+
+  .product{
+    max-width: 220px;
+    padding: 20px;
+    height: 345px;
+
+    &__name{
+      margin-bottom: 20px;
+
+      a{
+        color: #292929;
+        font-family: "Gotham Pro";
+        font-size: 14px;
+        font-weight: 400;
+        text-decoration: none;
+      }
+    }
+
+    &__price{
+      margin-bottom: 20px;
+    }
+
+    &__add{
+      width: 180px;
+      height: 50px;
+    }
+    
+  }
+
+  &__item{
+
+    &--sale{
+
+
+      .product{
+
+        &__image{
+          position: relative;
+  
+          &::before{
+            content: 'АКЦИЯ';
+            color: #ffffff;
+            font-family: "Gotham Pro";
+            font-size: 10px;
+            font-weight: 500;
+            width: 55px;
+            height: 23px;
+            background-color: #ff0000;
+            position: absolute;
+            left: 10px;
+            top: 10px;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+          }
+        }
+
+        &__price{
+          display: flex;
+
+          del{
+            display: block;
+            color: #979797;
+            font-family: "Gotham Pro";
+            font-size: 12px;
+            font-weight: 400;
+            text-decoration: line-through;
+            margin-right: 10px;
+          }
+
+          ins{
+            color: #ff0000;
+            font-family: "Gotham Pro";
+            font-size: 16px;
+            font-weight: 500;
+            text-decoration: none;
+          }
+        }
+      }
+
+
+    }
+  }
+}
+
+@media(max-width: 1000px){
+  .popular{
+
+    &__wrapper{
+      padding: 0 calc(50% - 360px);
+    }
+
+    &__item{
+
+      &:nth-child(2n){
+        margin-right: 20px;
+      }
+      &:nth-child(3n){
+        margin-right: 0px;
+      }
+    }
+  }
+}
+
+
+@media(max-width: 750px){
+  .popular{
+
+    &__wrapper{
+      padding: 0 calc(50% - 230px);
+    }
+
+    &__item{
+
+      &:nth-child(2n){
+        margin-right: 0px;
+      }
+      &:nth-child(3n){
+        margin-right: 20px;
+      }
+    }
+  }
+}
+
+@media(max-width: 670px){
+  .popular{
+
+    &__item{
+      margin-right: 20px;
+    }
+  }
+}
+
+@media(max-width: 510px){
+  .popular{
+
+    &__wrapper{
+      padding: 0 calc(50% - 110px);
+    }
+
+    &__item{
+      margin-right: 0px;
+
+      &:nth-child(3n) {
+        margin-right: 0px;
+      }
+    }
+  }
+}

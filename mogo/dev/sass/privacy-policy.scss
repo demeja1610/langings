@@ -1,0 +1,22 @@
+.privacy-policy{
+    cursor: pointer;
+    transition: .3s;
+    font-size: 16px;
+    color: $brand-black;
+
+    &:hover{
+        color: $pink;
+    }
+}
+
+@media(min-width: 1921px){
+    .privacy-policy{
+        cursor: pointer;
+        transition: .3s;
+        font-size: 1.6vh;
+    
+        &:hover{
+            color: $pink;
+        }
+    }
+}

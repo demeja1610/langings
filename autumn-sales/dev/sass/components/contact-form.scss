@@ -1,0 +1,29 @@
+.contact-form{
+
+    &__input{
+        border: 2px solid #dddddd;
+        padding: 15px 20px;
+        color: #494949;
+        font-size: 14px;
+        font-weight: 300;
+        line-height: 14px;
+        margin-bottom: 30px;
+        min-width: 270px;
+        transition: .3s;
+    }
+
+    &__message{
+        height: 190px;
+    }
+
+    &__send{
+        padding: 17px 40px;
+        min-width: 230px;
+    }
+
+    .grecapcha{
+        display: flex;
+        justify-content: center;
+        margin-bottom: 20px;
+    }
+}

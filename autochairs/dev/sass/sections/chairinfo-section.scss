@@ -1,0 +1,160 @@
+.chairinfo-section{
+  @include container(940);
+  padding-top: 90px;
+  padding-bottom: 80px;
+  display: flex;
+  justify-content: center;
+
+  &__content{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 40px 0;
+    width: 100%;
+    max-width: 235px;
+
+    &:nth-child(3){
+
+      .chairinfo-section__item{
+        align-items: flex-start;
+
+        &-title{
+          text-align: left;
+        }
+
+        &-desc{
+          text-align: left;
+        }
+      }
+    }
+  }
+
+  &__item{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+
+    &-title{
+      color: #68b0c9;
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 15px;
+      text-align: right;
+    }
+
+    &-desc{
+      color: $text-black;
+      width: 100%;
+      font-size: 14px;
+      font-weight: 300;
+      text-align: right;
+      word-wrap: break-word;
+    }
+  }
+}
+
+@media(max-width: 970px){
+  .chairinfo-section{
+    padding: 30px 15px;
+
+    &__image{
+      width: 320px;
+
+      img,source{
+        width: 100%;
+        height: auto;
+      }
+    }
+  }
+}
+
+@media(max-width: 770px){
+  .chairinfo-section{
+    padding: 30px 15px;
+    flex-wrap: wrap;
+
+    &__image{
+      display: none;
+    }
+
+    &__item{
+      align-items: center;
+      padding: 20px;
+      background-image: linear-gradient(to bottom,#f9fbfd 0,#ecf3f8 100%);
+      border-radius: 20px;
+      overflow: hidden;
+      width: 47%;
+      margin-right: 6%;
+      margin-bottom: 6%;
+
+      &:last-child{
+        margin-right: 0;
+      }
+
+      &-title{
+        text-align: center;
+        margin-bottom: 5px;
+      }
+
+      &-desc{
+        text-align: center;
+      }
+    }
+
+    &__content{
+      padding: 0;
+      width: 100%;
+      max-width: 100%;
+      flex-direction: row;
+  
+      &:nth-child(3){
+  
+        .chairinfo-section__item{
+          align-items: center;
+  
+          &-title{
+            text-align: center;
+          }
+  
+          &-desc{
+            text-align: center;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media(max-width: 570px){
+  .chairinfo-section{
+
+    &__content{
+      flex-direction: column;
+      align-items: center;
+      margin-bottom: 20px;
+
+      &:last-child{
+        margin-bottom: 0;
+      }
+    }
+
+    &__item{
+      margin-right: 0;
+      width: 70%;
+      margin-bottom: 20px;
+
+      &:last-child{
+        margin-bottom: 0;
+      }
+    }
+  }
+}
+
+@media(max-width: 470px){
+  .chairinfo-section{
+
+    &__item{
+      width: 85%;
+    }
+  }
+}

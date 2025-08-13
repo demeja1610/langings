@@ -1,0 +1,54 @@
+.input{
+	&-text{
+		padding: 0px 5px 0px 5px;
+		height: 50px;
+		background: transparent;
+		border:none;
+		border-bottom:1px solid #fff;
+		outline: none;
+		font-family: Raleway, sans-serif;
+		color: #ffffff;
+		font-size: 15px;
+		font-weight: 400;
+		line-height: 51px;
+		margin-bottom: 10px;
+		transition: .3s;
+		&::placeholder{
+			opacity: 0.6;
+			color: #ffffff;
+			font-family: Raleway, sans-serif;
+			font-size: 15px;
+			font-weight: 400;
+			line-height: 51px;
+		}
+		&:focus{
+			border-color:#6eeee4;
+		}
+	}
+	&-email{
+		padding: 0px 5px 0px 5px;
+		height: 50px;
+		background: transparent;
+		border:none;
+		border-bottom:1px solid #fff;
+		outline: none;
+		font-family: Raleway, sans-serif;
+		color: #ffffff;
+		font-size: 15px;
+		font-weight: 400;
+		line-height: 51px;
+		margin-bottom: 10px;
+		transition: .3s;
+		&::placeholder{
+			opacity: 0.6;
+			color: #ffffff;
+			font-family: Raleway, sans-serif;
+			font-size: 15px;
+			font-weight: 400;
+			line-height: 51px;
+		}
+		&:focus{
+			border-color:#6eeee4;
+		}
+	}
+}

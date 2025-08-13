@@ -1,0 +1,12 @@
+<?php
+    require_once('./header.php');
+    require_once('./sections/first-section.php');
+    require_once('./sections/glazing.php');
+    require_once('./sections/trim.php');
+    require_once('./sections/works.php');
+    require_once('./sections/guarantee.php');
+    require_once('./sections/action.php');
+    require_once('./sections/contacts.php');
+    require_once('./sections/have-questions.php');
+    require_once('./footer.php');
+?>

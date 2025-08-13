@@ -1,0 +1,200 @@
+.contact-form{
+    border: 8px solid #3a5896;
+    padding: 42px 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 810px;
+    animation: fadeIn 0.8s ease both;
+
+    >.wrapper{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    &__title{
+        color: #000000;
+        font-family: "Playfair Display";
+        font-size: 22px;
+        font-weight: 700;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    &__subtitle{
+        color: #000000;
+        font-family: "Playfair Display";
+        font-size: 16px;
+        font-style: italic;
+        line-height: 24px;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    &__input{
+        margin-bottom: 15px;
+
+        &--phone{
+            padding: 0 25px;
+        }
+    }
+
+    &__send{
+        margin-bottom: 30px;
+    }
+
+    &__delay{
+        color: #000000;
+        font-family: Gilroy;
+        font-size: 13px;
+        font-weight: 400;
+        line-height: 22px;
+        text-align: center;
+        margin-bottom: 15px;
+    }
+
+    &__personal{
+        cursor: pointer;
+        user-select: none;
+        color: #999999;
+        font-size: 14px;
+        font-weight: 300;
+        position: relative;
+        line-height: 14px;
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        justify-content: center;
+        text-align: center;
+
+        .privacy-policy{
+            width: 100%;
+            text-align: center;
+        }
+    }
+
+    &__rules{
+        text-decoration: underline;
+        color: inherit;
+        cursor: pointer;
+    }
+
+    &__close{
+        position: absolute;
+        top: 5px;
+        right: 5px;
+        width: 20px;
+        height: 20px;
+        background-color: transparent;
+        border: none;
+        cursor: pointer;
+
+        &::before, &::after{
+            content:"";
+            width: 20px;
+            height: 2px;
+            background-color: #333;
+            border-radius: 2px;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        &::before{
+            transform: translate(-50%, -50%) rotate(-45deg);
+        }
+
+        &::after{
+            transform: translate(-50%, -50%) rotate(45deg);
+        }
+    }
+
+    &__open{
+        font-family: Gilroy;
+        text-align: center;
+        position: absolute;
+        background-color: #ff1b15;
+        border: none;
+        border-radius: 20px;
+        color: #fff;
+        height: 30px;
+        padding: 5px 20px;
+        z-index: 3;
+        cursor: pointer;
+        outline: none;
+        transition: .3s;
+    }
+
+    &--disabled{
+        animation: fadeOut 0.8s ease both;
+    }
+
+    &__hint{
+        font-family: Gilroy;
+        width: 100%;
+        margin-bottom: 10px;
+        color: tomato;
+        font-size: 16px;
+        text-align: center;
+    }
+}
+
+.contact-form__personal-checkbox:checked + .contact-form__personal::after{
+    opacity: 1;
+}
+
+@media(max-width: 600px){
+    .contact-form{
+        padding: 15px 20px;
+
+        .wrapper{
+            width: 100%;
+        }
+
+        .input-text{
+            width: 100%;
+        }
+
+        &__send{
+            width: 100%;
+            margin-bottom: 15px;
+        }
+
+        &__delay{
+            margin-bottom: 0px;
+        }
+
+        &__title{
+            margin-bottom: 10px;
+        }
+
+        &__subtitle{
+            margin-bottom: 10px;
+        }
+    }
+}
+
+@media(max-width: 500px){
+    .contact-form{
+        border: 2px solid #3a5896;
+    }
+}
+
+@media(max-width: 400px){
+    .contact-form{
+        
+        &__title{
+            font-size: 16px;
+        }
+    }
+}
+
+@media(max-width: 375px){
+    .contact-form{
+
+        padding: 10px;
+    }
+}

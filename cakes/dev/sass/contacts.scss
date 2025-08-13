@@ -1,0 +1,231 @@
+.contacts{
+
+  .container{
+    padding-top: 80px;
+    padding-bottom: 300px;
+    background-image: url(../images/minified/berries.png);
+    background-repeat: no-repeat;
+    background-position: bottom right;
+    background-color: #fbebea;
+
+    >.wrapper{
+      display: flex;
+    }
+  }
+
+  &__title{
+    color: #2d2829;
+    font-size: 40px;
+    font-weight: 700;
+  }
+
+  &__subtitle{
+    color: #32313d;
+    font-size: 35px;
+    font-weight: 400;
+    margin-top: 30px;
+    margin-bottom: 15px;
+  }
+
+  &__form{
+    max-width: 50%;
+    margin-right: 80px;
+
+    .input-text, .textarea{
+      outline: none;
+      border: none;
+      background-color: transparent;
+      border-bottom: 2px solid #e2d4d3;
+      color: #393844;
+      font-family: Circe;
+      font-size: 18px;
+      font-weight: 400;
+      line-height: 24px;
+      padding: 10px;
+    }
+
+    ::-webkit-input-placeholder {color:#d2c5c4};
+    ::-moz-placeholder          {color:#d2c5c4};/* Firefox 19+ */
+    :-moz-placeholder           {color:#d2c5c4};/* Firefox 18- */
+    :-ms-input-placeholder      {color:#d2c5c4};
+  }
+
+  &__fieldset{
+    border: none;
+
+    &-title{
+      color: #000000;
+      font-family: Circe;
+      font-size: 20px;
+      font-weight: 400;
+      line-height: 24px;
+    }
+  }
+
+  &__question{
+    height: 100px;
+    margin-bottom: 30px;
+  }
+
+  &__send{
+    width: 180px;
+    height: 51px;
+    margin-bottom: 20px;
+  }
+  
+  &__our{
+
+    &-phone, &-email, &-socials{
+      color: #000000;
+      font-family: Circe;
+      font-size: 20px;
+      font-weight: 400;
+      line-height: 24px;
+    }
+    &-phone{
+      margin-bottom: 25px;
+
+      &-link{
+        display: block;
+        text-decoration: none;
+        color: inherit;
+        transition: 0.3s;
+
+        &:hover{
+          color: $main-color;
+        }
+      }
+    }
+
+    &-email{
+      margin-bottom: 25px;
+      
+      &-link{
+        text-decoration: none;
+        color: inherit;
+        transition: 0.3s;
+
+        &:hover{
+          color: $main-color;
+        }
+      }
+    }
+
+    &-socials{
+      margin-bottom: 25px;
+    }
+
+    
+  }
+
+  .socials{
+
+    &__link{
+      width: 63px;
+      height: 63px;
+      margin-right: 30px;
+      border: none;
+    }
+  }
+}
+
+
+@media(max-width:940px){
+  .contacts{
+
+    .container{
+      padding-top: 50px;
+      background-image: url(../images/minified/berries-tablet.png);
+      background-position: bottom right -150px;
+      padding-bottom: 110px;
+    }
+
+    &__title{
+      font-size: 28px;
+    }
+
+    &__subtitle{
+      font-size: 22px;
+      margin-top: 0;
+      margin-bottom: 0px;
+    }
+
+    &__fieldset{
+
+      &-title{
+        font-size: 14px;
+        margin-bottom: 10px;
+      }
+    }
+
+    &__name, &__email, &__question{
+      background-color: #fff !important;
+      border-radius: 5px;
+    }
+
+    &__our{
+
+      &-phone, &-email, &-socials{
+        font-size: 16px;
+        margin-bottom: 10px;
+      }
+    }
+  }
+}
+@media(max-width:670px){
+  .contacts{
+    
+    .container{
+      background-image: none;
+      padding-bottom: 50px;
+    }
+
+    &__title{
+      text-align: center;
+    }
+
+    &__subtitle{
+      text-align: left;
+    }
+
+
+    .wrapper{
+      flex-direction: column;
+      align-items: center;
+      
+    }
+
+    &__form{
+      max-width: 100%;
+      margin-right: 0;
+
+      &-privacy{
+        text-align: center;
+      }
+    }
+
+    .input-text{
+      margin-bottom: 10px;
+    }
+
+    &__question{
+      margin-bottom: 15px;
+    }
+
+    &__send{
+      display: block;
+      margin: 0 auto;
+      margin-bottom: 20px;
+    }
+
+    .privacy-policy{
+      display: block;
+    }
+
+    &__content{
+      width: 100%;
+      padding-top: 30px;
+    }
+    
+  }
+}

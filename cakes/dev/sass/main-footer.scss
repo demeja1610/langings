@@ -1,0 +1,196 @@
+.main-footer{
+  background-color: #e8e8e8;
+  padding-top: 40px;
+
+  .container{
+    
+    >.wrapper{
+      display: flex;
+      padding-bottom: 40px;
+      border-bottom: 1px solid rgba( #000000, 0.1);
+    }
+  }
+
+  &__logo{
+    color: #2d2829;
+    margin-top: -4px;
+  }
+
+  .main-nav{
+
+    &__list{
+      justify-content: center;
+    }
+
+    &__link{
+      font-size: 16px;
+
+      &--tel{
+        display: none;
+      }
+    }
+
+  }
+
+  .socials{
+
+    &__link{
+      border: none;
+      background-color: transparent;
+    }
+  }
+
+  &__copy{
+    display: flex;
+    justify-content: space-between;
+  }
+}
+
+@media(max-width: 1220px){
+  .main-footer{
+
+    .wrapper{
+
+      .main-footer__socials{
+        display: none;
+      }
+    }
+
+    &__copy{
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+
+      .copy__item{
+        margin-right: 20px;
+      }
+    }
+    
+    .main-nav{
+
+      &__item{
+        margin-right: 25px;
+
+        &:last-child{
+          margin-right: 0;
+        }
+      }
+    }
+  }
+}
+
+@media(max-width: 1000px){
+  .main-footer{
+
+    .container{
+      padding: 0 20px;
+    }
+
+    .main-nav{
+
+      &__link{
+        font-size: 12px;
+      }
+    }
+
+    &__logo{
+      font-size: 18px;
+    }
+  }
+}
+
+@media(max-width: 768px){
+  .main-footer{
+    background-color: #898989;
+
+      &__logo{
+        color: #fff;
+      }
+
+      .main-nav{
+
+        &__link{
+          color: #fff;
+        }
+      }
+
+      &__copy{
+        
+        .copy__item, .privacy-policy{
+          color: #ababab;
+        }
+      }
+  }
+}
+
+@media(max-width: 740px){
+  .main-footer{
+
+    &__logo{
+      margin-bottom: 10px;
+      font-size: 28px;
+      text-align: center;
+    }
+
+    .wrapper{
+      flex-direction: column;
+    }
+
+    .main-nav{
+
+      &__list{
+        flex-direction: column;
+        align-items:  center;
+      }
+
+      &__item{
+        margin: 0;
+      }
+
+      &__link{
+
+        &--tel{
+          display: flex;
+          justify-content: center;
+        }
+      }
+    }
+
+    .wrapper{
+
+      .main-footer__socials{
+        display: flex;
+      }
+    }
+
+    &__copy{
+      padding-left: 0 !important;
+
+      .main-footer__socials{
+        display: none;
+      }
+    }
+
+    &__socials{
+      justify-content: center;
+    }
+  }
+}
+
+@media(max-width: 430px){
+  .main-footer{
+
+    &__copy{
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .copy__item{
+      margin: 0;
+    }
+
+    .privacy-policy{
+      margin-top: 10px;
+    }
+  }
+}

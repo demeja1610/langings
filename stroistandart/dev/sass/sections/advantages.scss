@@ -1,0 +1,86 @@
+.advantages{
+  padding: 80px 0;
+  background-color: $sc5;
+  
+  &__title{
+    color: $sc2;
+    font-size: 20px;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-align: center;
+    margin-bottom: 40px;
+  }
+
+  &__wrapper{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  &__item{
+    width: 290px;
+    border: 2px solid #ffffff;
+    margin: 10px;
+    transition: 0.3s;
+    padding: 20px;
+
+    &-title{
+      margin-bottom: 15px;
+      text-align: center;
+      font-weight: 700;
+    }
+  }
+  
+  &__image{
+    display: block;
+    margin-bottom: 20px;
+
+    img, source{
+      display: block;
+      margin-right: auto;
+      margin-left: auto;
+    }
+  }
+
+  &__desc{
+    text-align: center;
+  }
+}
+
+@media(max-width: 1010px){
+  .advantages{
+
+    &__item{
+      padding: 15px;
+      width: 300px;
+      flex-grow: 1;
+    }
+
+    &__image{
+      margin-bottom: 20px;
+    }
+  }
+}
+
+@media(max-width: 720px){
+  .advantages{
+
+    &__item{
+      width: 100%;
+      margin: 0;
+      margin-bottom: 10px;
+      padding: 15px;
+      flex-grow: 1;
+    }
+
+    &__image{
+      margin-bottom: 20px;
+    }
+  }
+}
+
+@media(max-width: 380px){
+  .advantages{
+    padding: 50px 0;
+  }
+}

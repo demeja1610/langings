@@ -1,0 +1,26 @@
+.socials{
+  display: flex;
+
+  &__link{
+    width: 36px;
+    height: 36px;
+    background-color: #ffffff;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 20px;
+    border-radius: 50%;
+    transition: .3s;
+    border: 1px solid $main-color;
+
+    &:last-child{
+      margin-right: 0;
+    }
+
+    &:hover{
+      transform: scale(1.1);
+
+    }
+  }
+}

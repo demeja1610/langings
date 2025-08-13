@@ -1,0 +1,189 @@
+.tenth-section{
+    padding: 80px 0;
+    background-color: #f8f2e4;
+
+    &__title{
+        margin-bottom: 100px;
+    }
+
+    &__test{
+
+        &-slides{
+            display: flex;
+            align-items: center;
+        }
+
+        &-image{
+            min-width: 150px;
+            min-height: 150px;
+            max-width: 150px;
+            max-height: 150px;
+            border-radius: 50%;
+            overflow: hidden;
+            margin-right: 40px;
+
+            img,source{
+                width: 100%;
+                height: auto;
+            }
+        }
+
+        &-name{
+            color: #000000;
+            font-family: "Muller Regular";
+            font-size: 18px;
+            font-weight: 400;
+            margin-bottom: 5px;
+
+            strong{
+                font-family: "Muller Bold";
+            }
+        }
+
+        &-link{
+            display: block;
+            color: #c94410;
+            font-family: "Muller Light";
+            font-size: 14px;
+            font-weight: 400;
+            text-decoration: underline;
+            margin-bottom: 15px;
+        }
+
+        &-text{
+            color: #393939;
+            font-family: "Muller Regular Italic";
+            font-size: 14px;
+            font-weight: 400;
+        }
+        
+        &-slider-wrapper{
+            height: 150px;
+            position: relative;
+            width: 100%;
+            padding-left: 10px;
+            padding-right: 10px;
+
+            input{
+                display: none;
+            }
+
+            .tenth-section__test-controls {
+                left: 50%;
+                bottom: -30px;
+                transform: translateX(-50%);
+                position: absolute;
+                z-index: 3;
+            }
+
+            label {
+                cursor: pointer;
+                display: inline-block;
+                height: 8px;
+                width: 8px;
+                background-color: #b4b4b4;
+                position: relative;
+                border-radius: 50%;
+                transition: background ease-in-out .5s;
+                margin-bottom: 0;
+                margin-right: 8px;
+                transition: .3s;
+
+                &:last-child{
+                    margin-right: 0;
+                }
+
+                &:hover{
+                    transform: scale(2);
+                }
+
+                &::after {
+                    content: " ";
+                    width: 5px;
+                    height: 5px;
+                    position: absolute;
+                    top: 50%;
+                    left: 50%;
+                    transform: translate(-50%, -50%);
+                    background-color: #fff;
+                    border-radius: 50%;
+                    opacity: 0;
+                }
+            }
+        }
+
+        &-slider{
+            height: inherit;
+            overflow: hidden;
+            position: relative;
+            width: inherit;
+        }
+
+        &-slides{
+            height: inherit;
+            opacity: 0;
+            position: absolute;
+            width: inherit;
+            z-index: 0;
+            transform: scale(1.5);
+            transition: transform ease-in-out .5s, opacity ease-in-out .5s;
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: top center;
+        }
+    }
+}
+
+#slide11:checked ~ .tenth-section__test-slider > .tenth-section__test-slide--1,
+#slide12:checked ~ .tenth-section__test-slider > .tenth-section__test-slide--2,
+#slide13:checked ~ .tenth-section__test-slider > .tenth-section__test-slide--3 {
+	opacity: 1;
+	z-index: 1;
+	transform: scale(1);
+}
+
+#slide11:checked ~ .tenth-section__test-controls label:nth-of-type(1), #slide12:checked ~ .tenth-section__test-controls label:nth-of-type(2), #slide13:checked ~ .tenth-section__test-controls label:nth-of-type(3){
+    transform: scale(2);
+    
+    &::after{
+        opacity: 1;
+    }
+}
+
+@media(max-width: 991px){
+    .tenth-section{
+        padding: 30px 0;
+        padding-bottom: 50px;
+
+        &__title{
+            margin-bottom: 50px;
+        }
+    }
+}
+
+@media(max-width: 575px){
+    .tenth-section{
+
+        &__test{
+            
+            &-image{
+                margin-right: 0;
+                margin-bottom: 20px;
+            }
+
+            &-slider-wrapper{
+                height: 390px;
+
+                .tenth-section__test-controls {
+                    bottom: -30px;
+                }
+            }
+
+            &-slides{
+                align-items: center;
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    }
+}

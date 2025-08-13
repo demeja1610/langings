@@ -1,0 +1,112 @@
+.intro{
+  padding-top: 190px;
+  padding-bottom: 195px;
+  background-color: $s4;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  
+	&__title, &__subtitle{
+    text-shadow: 4px 8px 10px rgba($black, 0.24);
+    font-size: 45px;
+    text-transform: uppercase;
+    color: $s1;
+    letter-spacing: 2.7px;
+    text-align: center;
+    margin-bottom: 15px;
+  }
+
+  &__subtitle{
+    margin-bottom: 150px;
+  }
+  
+	&__glass{
+		transition: .3s;
+		position: absolute;
+		bottom: 130px;
+		right: 243px;
+	}
+}
+
+@media(max-width:1140px){
+	.intro{
+
+		&__subtitle{
+			margin-bottom: 70px;
+    }
+	}
+}
+
+@media(max-width:960px){
+	.intro{
+
+		&__subtitle{
+			margin-bottom: 70px;
+			line-height: 50px;
+    }
+    
+		&__glass{
+			bottom: 30px;
+			right: 20px;
+		}
+	}
+}
+
+@media(max-width:670px){
+	.intro{
+    padding-top: 70px;
+    padding-bottom: 90px;
+    
+    &__title, &__subtitle{
+      font-size: 30px;
+      margin-bottom: 0;
+      line-height: 35px;
+    }
+
+    &__subtitle{
+      margin-bottom: 70px;
+    }
+	}
+}
+
+@media(max-width:500px){
+	.intro{
+    padding-bottom: 120px;
+    
+    &__title, &__subtitle{
+      font-size: 25px;
+      margin-bottom: 5px;
+      line-height: 30px;
+    }
+
+    &__subtitle{
+      margin-bottom: 40px;
+    }
+
+    &__glass{
+      bottom: 15px;
+    }
+	}
+}
+
+@media(max-width:500px){
+	.intro{
+    padding-top: 70px;
+    padding-bottom: 120px;
+    
+    &__title, &__subtitle{
+      font-size: 20px;
+      margin-bottom: 5px;
+      line-height: 25px;
+    }
+
+    &__subtitle{
+      margin-bottom: 40px;
+    }
+
+    &__glass{
+      bottom: 15px;
+    }
+	}
+}

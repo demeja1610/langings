@@ -1,0 +1,100 @@
+.accordeon{
+
+    &__item{
+        margin-bottom: 10px;
+
+        &.active{
+
+            .accordeon__chevron{
+                transform: translateY(-50%) rotate(180deg);
+            }
+        }
+    }
+
+    &__title{
+        width: 100%;
+        color: $brand-black;
+        font-size: 14px;
+        font-weight: 400;
+        text-transform: uppercase;
+        display: flex;
+        align-items: center;
+        position: relative;
+        border: 1px solid $very-light-gray;
+        padding: 15px;
+        cursor: pointer;
+    }
+
+    &__content{
+        border: 1px solid $very-light-gray;
+        border-top: none;
+        padding: 20px;
+        max-height: 180px;
+        display: none;
+        font-family: "Roboto";
+        font-weight: 300;
+        font-style: italic;
+        color: $gray;
+        font-size: 15px;
+        line-height: 24px;
+    }
+
+    &__text{
+        max-height: 140px;
+        overflow: auto;
+    }
+
+    &__icon{
+        fill: $brand-ocean;
+        margin-right: 15px;
+    }
+
+    &__chevron{
+        fill: $light-gray;
+        position: absolute;
+        right: 20px;
+        top: 50%;
+        transform: translateY(-50%);
+        transition: .3s;
+    }
+}
+
+@media(min-width: 1921px){
+    .accordeon{
+
+        &__item{
+            margin-bottom: 1vh;
+        }
+    
+        &__title{
+            font-size: 1.4vh;
+            border: 0.1vh solid $very-light-gray;
+            padding: 1.5vh;
+        }
+    
+        &__content{
+            border: 0.1vh solid $very-light-gray;
+            border-top: none;
+            padding: 2vh;
+            max-height: 18vh;
+            font-size: 1.5vh;
+            line-height: 2.4vh;
+        }
+    
+        &__text{
+            max-height: 14vh;
+        }
+    
+        &__icon{
+            margin-right: 0.78125vw;
+            width: 3vh;
+            height: 3vh;
+        }
+    
+        &__chevron{
+            right: 1.041667vw;
+            width: 1.145833vw;
+            height: 1.2vh;
+        }
+    }
+}

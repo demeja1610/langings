@@ -1,0 +1,35 @@
+.to-up{
+  width: 50px;
+  height: 50px;
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  border: 2px solid transparent;
+  border-radius: 50%;
+  background-color: #fa8633;
+  transition: .3s;
+  outline: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: translateX(150%);
+
+  &.active{
+    transform: translateX(0);
+  }
+
+  &__icon{
+    transition: all .3s;
+    fill: #fff;
+    transform: rotate(-90deg);
+  }
+
+  &:hover{
+    border: 2px solid #fa8633;
+    background-color: #fff;
+
+    .to-up__icon{
+      fill: #fa8633;
+    }
+  }
+}

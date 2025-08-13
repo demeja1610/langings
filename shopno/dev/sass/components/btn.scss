@@ -1,0 +1,29 @@
+.btn{
+  text-decoration: none;
+  color: $s1;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 28px;
+  text-transform: uppercase;
+  letter-spacing: 2.16px;
+  background: transparent;
+  border: 2px solid rgba($s1, 0.5);
+  border-radius: 2px;
+  padding: 10px 44px;
+  cursor: pointer;
+  outline: none;
+  transition: .3s;
+
+  &:hover{
+    background-color: rgba($s2, 0.5);
+  }
+
+  &--bright{
+    background-color: $s2;
+    border: none;
+
+    &:hover{
+      color: $white;
+    }
+  }
+}

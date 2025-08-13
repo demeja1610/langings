@@ -1,0 +1,134 @@
+// require
+@import "var.scss";
+@import "fonts.scss";
+@import "keyframes.scss";
+
+// lobs
+@import './libs/lightgallery/lightgallery.scss';
+@import './libs/splide/core/splide-core.scss';
+@import './libs/toastify/toastify.scss';
+
+// components
+@import "./components/container.scss";
+@import "./components/logo.scss";
+@import "./components/btn.scss";
+@import "./components/call-master.scss";
+@import "./components/schedule.scss";
+@import "./components/order-call.scss";
+@import "./components/advantages.scss";
+@import "./components/contact-form.scss";
+@import "./components/input-text.scss";
+@import "./components/policy-trigger.scss";
+@import "./components/title.scss";
+@import "./components/timer.scss";
+@import "./components/label.scss";
+@import "./components/modal.scss";
+@import "./components/overlay.scss";
+@import "./components/splide.scss";
+
+// sections
+@import "./sections/main-header.scss";
+@import "./sections/first-section.scss";
+@import "./sections/glazing.scss";
+@import "./sections/trim.scss";
+@import "./sections/works.scss";
+@import "./sections/guarantee.scss";
+@import "./sections/action.scss";
+@import "./sections/contacts.scss";
+@import "./sections/have-questions.scss";
+@import "./sections/main-footer.scss";
+@import "./sections/policy.scss";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Open Sans";
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1;
+}
+
+html, body{
+    overflow-x: hidden;
+}
+
+body {
+  font-family: "Open Sans", sans-serif;
+
+  >div[style]:not(.toastify):not(.lg-backdrop), .cbalink{
+    display: none !important;
+  }
+}
+
+img.lazy,
+source[data-srcset]{
+  transition: 0.3s !important;
+  opacity: 0;
+
+  &.loaded {
+    opacity: 1;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb {
+  background: $site-color-light;
+  border-radius: 10px;
+}
+
+.lightbox{
+
+    img, source &::before, &::after{
+        pointer-events: none !important;
+    }
+}
+
+.dn{
+  display: none;
+}
+
+.active-modal{
+  overflow: hidden !important;
+}
+
+.toastify{
+
+  &.error{
+    background: red !important;
+  }
+
+  &.success{
+    background: green !important;
+  }
+}
+
+.no-webp{
+
+    .action{
+      background-image: url(../images/bg-6.png) !important;
+    }
+
+    .first-section{
+      background-image: url(../images/first-section-bg.png) !important;
+    }
+}
+
+// input[type="checkbox"]:checked + .label--checkbox::after{
+//     opacity: 1;
+// }
+
+// @media(max-width: 570px){
+//     .title{
+//         font-size: 30px;
+//     }
+
+//     .subtitle{
+//         font-size: 25px;
+//     }
+// }

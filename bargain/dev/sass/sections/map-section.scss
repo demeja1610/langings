@@ -1,0 +1,159 @@
+.map-section{
+    padding-top: 35px;
+    position: relative;
+
+    &__map{
+        min-height: 510px;
+        position: relative;
+        max-height: 510px;
+    }
+
+    &__overlay{
+        content:"";
+        width: 100%;
+        height: 100%;
+        background-color: rgba(#594aaf, 0.8);
+        position: absolute;
+        top: 0;
+        left: 0;
+        z-index: 2;
+        transition: .3s;
+    }
+
+    &__contacts{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        text-align: right;
+        margin-bottom: 10px;
+
+        &-tel, &-email, &-adress{
+            font-family: "Proxima Nova";
+            color: #594aaf;
+            display: block; 
+            text-align: right;
+            font-size: 20px;
+            font-weight: 300;
+
+            &::before, &::after{
+                background-color: #594aaf !important;
+            }
+        }
+
+        &-tel{
+            margin-bottom: 10px;
+        }
+
+        &-email{
+            margin-bottom: 15px;
+        }
+    }
+
+    &__enable{
+        z-index: 3;
+        position: absolute;
+        top: 20px;
+        left: 20px;
+        max-width: 320px;
+        padding: 15px;
+        background-position: center center;
+        background-color: #fff;
+        border: none;
+        font-size: 18px;
+        transition: .3s;
+        color: #594aaf;
+        cursor: pointer;
+        outline-color: #594aaf;
+
+        &:hover{
+            transform: translate(-10px, -10px);
+            box-shadow: 10px 10px 0px #594aaf;
+        }
+
+        &.active{
+            background-color: #594aaf;
+            color: #fff;
+        }
+    }
+
+    &__content{
+        z-index: 3;
+        width: 100%;
+        position: absolute;
+        top: 0;
+        left: 50%;
+        transform: translateX(-50%);
+        display: flex;
+        height: 100%;
+    }
+
+    .contact-form{
+        position: absolute;
+        top: 35px;
+        right: 10px;
+
+        &__title{
+            margin-bottom: 10px;
+        }
+    }
+
+    &__title{
+        color: #ffffff;
+        font-family: "Proxima Nova";
+        font-size: 56px;
+        font-weight: 300;
+        text-transform: uppercase;
+        margin-bottom: 30px;
+    }
+}
+
+@media(max-width: 920px){
+    .map-section{
+
+        &__form{
+            right: 20px;
+        }
+    }
+}
+
+@media(max-width: 720px){
+    .map-section{
+
+        &__content{
+            padding-top: 15px;
+            position: unset;
+            transform: unset;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .contact-form{
+            position: unset;
+            margin-bottom: 30px;
+        }
+    }
+}
+
+@media(max-width: 675px){
+    .map-section{
+        
+        &__title{
+            text-align: center;
+        }
+    }
+}
+
+@media(max-width: 480px){
+    .map-section{
+        
+        &__title{
+            font-size: 35px;
+        }
+
+        .contact-form{
+            box-shadow: none;
+        }
+    }
+}

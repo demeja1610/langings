@@ -1,0 +1,135 @@
+.sertification-section{
+  @include container(770);
+  padding-top: 80px;
+  padding-bottom: 90px;
+  display: flex;
+  flex-wrap: wrap;
+  background-image: linear-gradient(to bottom, #f9fbfd 0%, #ecf3f8 100%);
+  justify-content: space-between;
+
+  &__title{
+    width: 100%;
+    color: #535353;
+    text-align: center;
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 90px;
+  }
+
+  &__image{
+    width: 232px;
+    border: 5px solid #484848;
+    box-shadow: 0 4px 8px rgba(1, 1, 1, 0.15), inset 0 5px 18px rgba(1, 1, 1, 0.1);
+    background-color: #ffffff;
+    display: block;
+
+    img, source{
+      width: 100%;
+      height: auto;
+    }
+  }
+
+  &__content{
+    width: 60%;
+
+    &-title{
+      color: #68b0c9;
+      font-size: 22px;
+      font-weight: 700;
+      display: flex;
+      margin-bottom: 50px;
+
+      svg{
+        fill: #68b0c9;
+        margin-right: 20px;
+      }
+    }
+
+    &-text{
+      color: $text-black;
+      font-size: 18px;
+      font-weight: 500;
+      margin-bottom: 25px;
+
+      &:last-child{
+        margin-bottom: 0;
+      }
+    }
+  }
+}
+
+@media(max-width: 970px){
+  .sertification-section{
+    padding: 30px 15px;
+
+    &__title{
+      margin-bottom: 25px;
+    }
+  }
+}
+
+@media(max-width: 770px){
+  .sertification-section{
+    justify-content: center;
+
+    .glightbox{
+      margin-right: 30px;
+    }
+
+    &__image{
+      width: 180px;
+    }
+
+    &__content{
+      
+      &-title{
+        font-size: 18px;
+        display: flex;
+        align-items: center;
+        margin-bottom: 15px;
+
+        svg{
+          width: 24px;
+          height: 20px;
+          margin-right: 5px;
+        }
+      }
+
+      &-text{
+        font-size: 16px;
+        margin-bottom: 5px;
+      }
+    }
+  }
+}
+
+@media(max-width: 570px){
+  .sertification-section{
+    flex-direction: column;
+    align-items: center;
+
+    &__title{
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    .glightbox{
+      margin-right: 0;
+      order: 1;
+    }
+
+    &__content{
+      width: 100%;
+      margin-bottom: 20px;
+
+      &-title{
+        justify-content: center;
+        text-align: center;
+
+        br{
+          display: none;
+        }
+      }
+    }
+  }
+}

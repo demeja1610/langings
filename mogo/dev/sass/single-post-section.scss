@@ -1,0 +1,121 @@
+.single-post-section{
+    padding-bottom: 50px;
+
+    &__content{
+        padding: 0 15px;
+
+        p{
+            line-height: 1.5;
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+    
+        ul{
+            width: 100%;    
+            display: flex;
+            list-style: none;
+            flex-direction: column;
+    
+            li{
+                margin-bottom: 10px;
+                position: relative;
+                padding-left: 20px;
+    
+                &::before{
+                    content:"";
+                    border-radius: 50%;
+                    position: absolute;
+                    top: 50%;
+                    left: 0;
+                    width: 7px;
+                    height: 7px;
+                    background-color: $pink;
+                    transform: translateY(-50%);
+                }
+            }
+        }
+
+        h1,h2,h3,h4,h5,h6{
+            margin-bottom: 20px;
+            text-align: center;
+        }
+    }
+   
+    &__preview{
+        background-size: cover;
+        background-repeat: no-repeat;
+        
+        &-image{
+            width: 50%;
+            margin-right: 20px;
+            margin-bottom: 20px;
+            float: left;
+            max-height: 500px;
+        }
+
+        &-img{
+            width: 100%;
+            height: auto;
+        }
+    }
+}
+
+@media(min-width: 1921px){
+    .single-post-section{
+        padding-bottom: 5vh;
+    
+        &__content{
+    
+            p{
+                margin-bottom: 1vh;
+                font-size: 1.6vh;
+            }
+        
+            ul{
+                li{
+                    margin-bottom: 1vh;
+                    padding-left: 1.041667vw;
+        
+                    &::before{
+                        width: .7vh;
+                        height: .7vh;
+                    }
+                }
+            }
+    
+            h1,h2,h3,h4,h5,h6{
+                margin-bottom: 2vh;
+                text-align: center;
+            }
+        }
+       
+        &__preview{
+            background-size: cover;
+            background-repeat: no-repeat;
+            
+            &-image{
+                margin-right: 2vh;
+                margin-bottom: 2vh;
+                float: left;
+                max-height: 50vh;
+            }
+        }
+    }
+}
+
+@media(max-width: 640px){
+    .single-post-section{
+
+        &__preview{
+
+            &-image{
+                display: block;
+                margin-right: auto;
+                margin-left: auto;
+                width: 100%;
+                max-width: 350px;
+                float: unset;
+            }
+        }
+    }
+}

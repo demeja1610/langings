@@ -1,0 +1,18 @@
+.section-subtitle{
+	color: darken($gray, 20%);
+	font-family: Merriweather, serif;
+	font-size: 18px;
+	font-weight: 400;
+	line-height: 28px;
+	text-transform: uppercase;
+	display: block;
+	text-align: center;
+	letter-spacing: 1.02px;
+}
+
+@media(max-width: 650px){
+	.section-subtitle{
+		font-size: 16px;
+		line-height: 18px;
+	}
+}

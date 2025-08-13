@@ -1,0 +1,66 @@
+.section-map{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    @include bg-before-white();
+    background-repeat: no-repeat;
+    background-position: center 50px center;
+    background-attachment: fixed;
+
+    &__open{
+        background-color: transparent;
+        border: none;
+        color: $pink;
+        position: relative;
+        font-size: 24px;
+        font-weight: 700;
+        text-transform: uppercase;
+        cursor: pointer;
+        transition: .3s;
+        outline: none;
+
+        &:hover{
+            transform: scale(1.1);
+        }
+
+        &::before{
+            content:"";
+            background-color: $pink;
+            height: 3px;
+            width: 50px;
+            position: absolute;
+            bottom: -20px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+    }
+
+    &__icon{
+        fill: $pink;
+        margin-bottom: 10px;
+    }
+}
+
+@media(min-width: 1921px){
+    .section-map{
+        background-position: center 5vh center;
+        background-size: cover;
+    
+        &__open{
+            font-size: 2.4vh;
+    
+            &::before{
+                height: .3vh;
+                width: 2.604167vw;
+                bottom: -2vh;
+            }
+        }
+    
+        &__icon{
+            width: 1.041667vw;
+            height: 2.6vh;
+            margin-bottom: 1vh;
+        }
+    }
+}

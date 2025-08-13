@@ -1,0 +1,58 @@
+.fourth-section{
+    padding-top: 55px;
+    padding-bottom: 45px;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    &__title{
+        width: 100%;
+        color: #c69c6d;
+        font-family: "Proxima Nova";
+        font-size: 56px;
+        font-weight: 300;
+        text-transform: uppercase;
+        text-align: right;
+        text-shadow: -3px -3px 2px #594aaf;
+        margin-bottom: 60px;
+    }
+
+    &__testimonials{
+        margin-bottom: 20px;
+    }
+
+    &__more{
+        display: block;
+        margin: 0 auto;
+        text-align: center;
+        color: #594aaf;
+        font-family: "Proxima Nova";
+        font-size: 29px;
+        font-weight: 400;
+    }
+}
+
+@media(max-width: 1000px){
+    .fourth-section{
+
+        >.container{
+            width: 100%;
+            max-width: 100%;
+            margin: 0;
+            padding-right: 100px;
+            padding-left: 100px;
+        }
+    }
+}
+
+@media(max-width: 720px){
+    .fourth-section{
+
+        >.container{
+            padding: 20px;
+        }
+
+        &__more{
+            color: #fff;
+        }
+    }
+}

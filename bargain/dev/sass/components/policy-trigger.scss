@@ -1,0 +1,13 @@
+.policy-trigger{
+    color: #fff;
+    font-family: "Proxima Nova";
+    font-size: 16px;
+    font-weight: 300;
+    margin-bottom: 10px;
+    transition: .3s;
+    cursor: pointer;
+
+    &:hover{
+        color: #c69c6d;
+    }
+}

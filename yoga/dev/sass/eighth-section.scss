@@ -1,0 +1,124 @@
+.eighth-section{
+    padding-top: 30px;
+    padding-bottom: 80px;
+    background-color: #f8f2e4;
+
+    &__images{
+        padding-right: 50px;
+        padding-left: 0;
+    }
+
+    &__image{
+        margin-bottom: 20px;
+        padding: 0;
+        padding-right: 10px;
+        padding-left: 10px;
+
+        img, source{
+            width: 100%;
+            height: auto;
+        }
+    }
+
+    &__content{
+        padding: 0;
+        padding-top: 25px;
+    }
+
+    &__title{
+        color: #000000;
+        font-family: "Muller Medium";
+        font-size: 30px;
+        font-weight: 400;
+        margin-bottom: 25px;
+    }
+
+    &__city{
+        display: block;
+        color: #4b4b4b;
+        font-family: "Muller Light";
+        font-size: 14px;
+        font-weight: 400;
+    }
+
+    &__desc{
+        color: #000000;
+        font-family: "Muller Light";
+        font-size: 14px;
+        font-weight: 400;
+        margin-bottom: 10px;
+    }
+
+    &__include{
+        color: #454545;
+        font-family: "Muller Light";
+        font-size: 14px;
+        font-weight: 400;
+        padding: 0;
+        padding-left: 30px;
+        padding-right: 10px;
+        margin-bottom: 10px;
+        display: flex;
+        position: relative;
+        
+
+        &-image{
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 13px;
+            height: 13px;
+            display: flex;
+
+            img, source{
+                width: 14px;
+                height: 13px;
+            }
+        }
+    }
+}
+
+@media(max-width: 991px){
+    .eighth-section{
+        padding-top: 0;
+        padding-bottom: 20px;
+
+        &__title{
+            text-align: center;
+        }
+
+        &__include{
+            padding-left: 50px;
+
+            &-image{
+                left: 20px;
+            }
+        }
+
+        &__images{
+            padding-right: 0;
+            order: 2;
+
+            >.row{
+                padding: 10px;
+            }
+        }
+    }
+}
+
+@media(max-width: 575px){
+    .eighth-section{
+        
+        &__content{
+            padding-left: 10px;
+            padding-right: 10px;
+        }
+
+        &__desc{
+
+            br{
+                display: none;
+            }
+        }
+    }
+}

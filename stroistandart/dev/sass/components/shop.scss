@@ -1,0 +1,147 @@
+.shop{
+  display: flex;
+  flex-wrap: wrap;
+  padding: 0 calc(50% - ((320px * 4 + 20px * 4) / 2));
+
+  &__item{
+    width: 320px;
+    padding: 15px;
+    border: 2px solid rgba($sc1, 0.3);
+    background-color: #ffffff;
+    transition: 0.3s;
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+
+    &-image{
+      position: relative;
+      max-height: 250px;
+      min-height: 250px;
+      overflow: hidden;
+      margin-bottom: 15px;
+    }
+
+    &-img{
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    &-name{
+      font-size: 15px;
+      margin-bottom: 15px;
+      text-decoration: none;
+      text-align: center;
+      font-weight: 800;
+    }
+
+    &-price{
+      color: darken($color: $sc2, $amount: 10%);
+      font-size: 16px;
+      font-weight: 500;
+      display: block;
+      text-align: center;
+      margin-bottom: 15px;
+  
+      del{
+       text-decoration: none;
+      }
+    }
+
+    .btn{
+      width: 100%;
+      font-size: 16px;
+      padding: 10px 25px;
+      border: 2px solid $sc1;
+    }
+
+    &--sale{
+
+      .shop__item{
+
+        &-image{
+
+          &::before{
+            content: 'АКЦИЯ';
+            color: #ffffff;
+            font-size: 12px;
+            font-weight: 500;
+            padding: 5px 10px;
+            background-color: $sc3;
+            position: absolute;
+            left: 10px;
+            top: 10px;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+          }
+        }
+
+        &-price{
+          display: flex;
+
+          del{
+            display: block;
+            color: #979797;
+            font-size: 12px;
+            font-weight: 400;
+            text-decoration: line-through;
+            margin-right: 10px;
+          }
+
+          ins{
+            color: $sc3;
+            font-size: 16px;
+            font-weight: 500;
+            text-decoration: none;
+          }
+        }
+      }
+    }
+
+    &.added{
+
+      .btn{
+        background-color: #fff;
+        cursor: default;
+      }
+    }
+  }
+}
+
+@media(max-width: 1390px){
+  .shop{
+    padding: 0 calc(50% - ((320px * 3 + 20px * 3) / 2));
+  }
+}
+
+@media(max-width: 1050px){
+  .shop{
+    padding: 0 calc(50% - ((320px * 2 + 20px * 2) / 2));
+  }
+}
+
+@media(max-width: 710px){
+  .shop{
+    padding: 0 calc(50% - ((290px * 2 + 20px * 2) / 2));
+   
+    &__item{
+      width: 290px;
+    }
+  }
+}
+
+@media(max-width: 650px){
+  .shop{
+    padding: 0 calc(50% - ((420px) / 2));
+   
+    &__item{
+      width: 100%;
+      max-width: 400px;
+    }
+  }
+}

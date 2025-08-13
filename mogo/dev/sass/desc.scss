@@ -1,0 +1,18 @@
+.desc{
+    color: $gray;
+    font-family: Roboto;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 24px;
+    text-align: center;
+    margin-bottom: 90px;
+    padding: 0 15px;
+}
+
+@media(min-width: 1921px){
+    .desc{
+        font-size: 1.5vh;
+        line-height: 2.4vh;
+        margin-bottom: 9vh;
+    }
+}

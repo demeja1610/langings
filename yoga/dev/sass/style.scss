@@ -1,0 +1,208 @@
+// dependencies
+@import 'animate.min.scss';
+@import 'fonts.scss';
+
+// components
+@import 'btn.scss';
+@import 'navbar.scss';
+@import 'social-link.scss';
+@import 'phone-link.scss';
+@import 'overlay.scss';
+@import 'modal.scss';
+@import 'to-up.scss';
+
+// sectionns
+@import 'main-header.scss';
+@import '404.scss';
+@import 'first-section.scss';
+@import 'second-section.scss';
+@import 'third-section.scss';
+@import 'fourth-section.scss';
+@import 'fifth-section.scss';
+@import 'sixth-section.scss';
+@import 'seventh-section.scss';
+@import 'eighth-section.scss';
+@import 'ninth-section.scss';
+@import 'tenth-section.scss';
+@import 'eleventh-section.scss';
+@import 'twelfth-section.scss';
+@import 'thirteenth-section.scss';
+@import 'fourteenth-section.scss';
+@import 'contact-section.scss';
+@import 'main-footer.scss';
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    overflow-x: hidden;
+}
+
+body{
+    overflow-x: hidden;
+    font-family: "Muller Regular", sans-serif;
+    line-height: 1;
+}
+
+img[data-src], source[data-srcset]{
+    opacity: 0;
+    transition: .3s;
+
+    &.loaded{
+        opacity: 1;
+    }
+}
+
+.no-webp{
+
+    .first-section, .not-found{
+        background-image: url(../images/bg-1.png) !important;
+        background-attachment: scroll;
+    }
+
+    .fourth-section__slider-item{
+
+        &--1{
+            background-image: url(../images/4_01.png) !important;
+        }
+        
+        &--2{
+            background-image: url(../images/4_02.png) !important;
+        }
+
+        &--3{
+            background-image: url(../images/4_03.png) !important;
+        }
+    }
+
+    .sixth-section__slider-item{
+
+        &--1{
+            background-image: url(../images/5_01.png) !important;
+        }
+        
+        &--2{
+            background-image: url(../images/5_02.png) !important;
+        }
+
+        &--3{
+            background-image: url(../images/5_03.png) !important;
+        }
+    }
+
+    .ninth-section__coach{
+
+        &--1{
+
+            .ninth-section__coach-slide{
+
+                &--1{
+                    background-image: url(../images/8_01.png) !important;
+                }
+
+                &--2{
+                    background-image: url(../images/8_02.png) !important;
+                }
+
+                &--3{
+                    background-image: url(../images/8_01.png) !important;
+                }
+
+                &--4{
+                    background-image: url(../images/8_02.png) !important;
+                }
+
+                &--5{
+                    background-image: url(../images/8_01.png) !important;
+                }
+            }
+        }
+
+        &--2{
+
+            .ninth-section__coach-slide{
+
+                &--1{
+                    background-image: url(../images/8_02.png) !important;
+                }
+
+                &--2{
+                    background-image: url(../images/8_01.png) !important;
+                }
+
+                &--3{
+                    background-image: url(../images/8_02.png) !important;
+                }
+
+                &--4{
+                    background-image: url(../images/8_01.png) !important;
+                }
+
+                &--5{
+                    background-image: url(../images/8_02.png) !important;
+                }
+            }
+        }
+    }
+}
+
+.container{
+    max-width: 970px;
+}
+
+
+.title{
+    color: #000000;
+    font-family: "Muller Medium";
+    font-size: 36px;
+    font-weight: 400;
+    position: relative;
+    text-align: center;
+
+    &::before{
+        content: "";
+        width: 119px;
+        height: 6px;
+        position: absolute;
+        bottom: -15px;
+        left: 50%;
+        transform: translateX(-50%);
+        background-image: url(../images/svg/icon-wave.svg);
+    }
+}
+
+.developer{
+    text-align: center;
+    color: #fff;
+    transition: .3s;
+    text-decoration: none;
+    padding: 10px;
+
+    &:hover{
+        text-decoration: underline;
+        color:#fa8633;
+    }
+}
+
+/* Track */
+::-webkit-scrollbar {
+    width: 10px;
+}
+::-webkit-scrollbar-track {
+    border-radius: 5px;
+}
+   
+  /* Handle */
+::-webkit-scrollbar-thumb {
+    background: #b1aeae;
+    border-radius: 10px;
+}
+
+@media(max-width: 570px){
+    .title{
+        font-size: 30px;
+    }
+}

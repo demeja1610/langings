@@ -1,0 +1,172 @@
+.social-content{
+  padding-top: 30px;
+  padding-bottom: 30px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+
+  &__info{
+    padding: 0 25px;
+    max-width: 33%;
+    min-width: 320px;
+  }
+
+  .logo{
+    display: block;
+    font-size: 46px;
+    font-weight: 700;
+    color: $light-gray;
+    text-transform: capitalize;
+    align-self: flex-start;
+    margin-bottom: 10px;
+
+    &:hover{
+      @extend .logo:hover;
+    }
+  }
+
+  &__desc{
+    color: $gray;
+    font-size: 15px;
+    font-weight: 400;
+    font-family: Roboto;
+    line-height: 24px;
+    margin-bottom: 15px;  
+  }
+
+  &__sub{
+    display: flex;
+
+    &-input{
+        flex-grow: 1;
+    }
+
+    &-send{
+        background-color: $brand-ocean;
+        color: $white;
+        font-size: 14px;
+        font-weight: 700;
+        text-transform: uppercase;
+        text-align: center;
+        border: none;
+        padding: 13px;
+        cursor: pointer;
+        max-height: 40px;
+        min-width: 150px;
+        transition: .3s;
+
+        &:hover{
+            background-color: $pink;
+        }
+    }
+  }
+
+  &__blog{
+    max-width: 33%;
+    min-width: 320px;
+    display: flex;
+    flex-direction: column;
+    padding: 0 25px;
+
+    &-title{
+        color: $brand-black;
+        font-size: 14px;
+        font-weight: 700;
+        text-transform: uppercase;
+        margin-bottom: 20px;
+    }
+
+    &-item{
+        display: flex;
+        align-items: center;
+        text-decoration: none;
+        transition: .3s;
+        position: relative;
+        max-height: 75px;
+        margin-bottom: 15px;
+        overflow: hidden;
+
+        &:last-child{
+            margin-bottom: 0;
+        }
+
+        &:hover{
+            box-shadow: 0px 0px 15px $very-light-gray;
+        }
+
+        &-image{
+            margin-right: 20px;
+            width: 100%;
+            max-width: 120px;
+            min-width: 120px;
+        }
+
+        &-img{
+            width: 100%;
+            height: auto !important;
+            display: block;
+        }
+
+        &-title{
+            color: $brand-black;
+            font-size: 12px;
+            font-weight: 700;
+            line-height: 18px;
+            text-transform: uppercase;
+        }
+
+        &-published{
+            color: $gray;
+            font-family: "Roboto";
+            font-style: italic  ;
+            font-size: 13px;
+            font-weight: 300;
+            line-height: 24px;
+        }
+    }
+  }
+}
+
+@media(max-width: 1110px){
+  .social-content{
+
+    &__info{
+      width: 100%;
+      max-width: 100%;
+      margin-bottom: 15px;
+    }
+
+    .logo{
+      font-size: 30px;
+    }
+
+    &__blog{
+      max-width: unset;
+      width: unset;
+      flex-grow: 1;
+    }
+  }
+}
+
+@media(max-width: 660px){
+  .social-content{
+    flex-direction: column;
+
+    &__blog, .recent-insta{
+      margin: 0 auto;
+    }
+
+    &__blog{
+      margin-bottom: 15px;
+    }
+  }
+}
+
+@media(max-width: 530px){
+  .social-content{
+    
+    &__sub{
+      flex-direction: column;
+    }
+  }
+}

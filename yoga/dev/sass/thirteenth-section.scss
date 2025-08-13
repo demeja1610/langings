@@ -1,0 +1,149 @@
+.thirteenth-section{
+    padding: 80px 0;
+    background-color: #f8f2e4;
+
+    &__title{
+        margin-bottom: 100px;
+    }
+
+    &__cost{
+        color: #dd490f;
+        margin-left: 25px;
+
+        &-row{
+            margin: 0;
+            padding: 0;
+            color: #000000;
+            font-family: "Muller Light";
+            font-size: 21px;
+            font-weight: 400;
+            margin-bottom: 30px;
+            display: flex;
+            justify-content: space-between;
+
+            strong{
+                font-family: "Muller Bold";
+            }
+        }
+
+        &-wrapper{
+            padding: 50px;
+            background-color: #fff;
+        }
+    }
+
+    &__subtitle{
+        color: #000000;
+        font-family: "Muller Medium";
+        font-size: 24px;
+        font-weight: 400;
+        margin-bottom: 40px;
+    }
+
+    &__spec{
+        background-color: #f4e1b6;
+        display: flex;
+        padding: 25px 50px;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 50px;
+
+        &-text{
+            color: #000000;
+            font-family: "Muller Medium";
+            font-size: 20px;
+            font-weight: 400;
+            margin: 0;
+        }
+
+        &-know{
+            background-color: transparent;
+            color: #e28234;
+            border-color: #e28234;
+
+            &:hover{
+                background-color: #e28234;
+                color: #fff;
+            }
+        }
+    }
+
+    &__include{
+        color: #4e4e4e;
+        font-family: "Muller Regular";
+        font-size: 18px;
+        font-weight: 400;
+        padding: 0;
+        padding-left: 35px;
+        margin: 0;
+        position: relative;
+        margin-bottom: 10px;
+
+        &-check{
+            position: absolute;
+            top: 50%;
+            left: 0;
+            transform: translateY(-50%);
+            fill: #de701f;
+        }
+    }
+
+    &__not-include{
+        padding: 0;
+        padding-left: 35px;
+        position: relative;
+        color: #4e4e4e;
+        font-family: "Muller Regular";
+        font-size: 18px;
+        font-weight: 400;
+
+        &-check{
+            position: absolute;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            fill: #acacac;
+        }
+    }
+
+    &__warning{
+        color: #000000;
+        font-family: "Muller Regular";
+        font-size: 18px;
+        font-weight: 400;
+        text-align: center;
+        margin-top: 50px;
+        margin-bottom: 0;
+    }
+}
+
+@media(max-width:991px){
+    .thirteenth-section{
+        padding: 30px 0;
+
+        &__title{
+            margin-bottom: 50px;
+        }
+    }
+}
+
+@media(max-width:575px){
+    .thirteenth-section{
+        
+        &__spec{
+            flex-direction: column;
+            text-align: center;
+
+            &-know{
+                margin-top: 15px;
+            }
+        }
+
+        &__cost{
+
+            &-wrapper{
+                padding: 25px;
+            }
+        }
+    }
+}

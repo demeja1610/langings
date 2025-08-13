@@ -1,0 +1,27 @@
+.schedule{
+  display: flex;
+  align-items: center;
+  padding: 12px;
+  min-width: 180px;
+
+  &__icon{
+    margin-right: 20px;
+    transition: all .3s;
+    fill: #a5a5a5;
+  }
+
+  &__text{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+  }
+
+  &__weekends, &__time{
+    color: $text-color-2;
+  }
+
+  &__time{
+    font-weight: 600;
+  }
+}

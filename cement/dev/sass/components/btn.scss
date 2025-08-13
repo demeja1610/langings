@@ -1,0 +1,77 @@
+.btn{
+  display: inline-block;
+  text-decoration: none;
+  padding: 15px 25px;
+  background-color: $sc1;
+  border:none;
+  transition: 0.3s;
+  color: $sc2;
+  font-family: "Gotham Pro";
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 22px;
+  outline: none;
+  cursor: pointer;
+  position: relative;
+
+  &::before{
+    content:"";
+    width: 20px;
+    height: 20px;
+    border-top: 3px solid $sc1;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    opacity: 0;
+    transition: .3s;
+  }
+
+  &:hover{
+    background-color: lighten($sc1, 20%);
+  }
+
+  &.loading{
+    color: transparent;
+    pointer-events: none;
+    background-color: lighten($sc1, 40%);
+
+    &::before{
+      opacity: 1;
+      animation: loading 1s linear infinite;
+    }
+  }
+
+  &--ghost{
+    padding: 10px 20px;
+    border: 2px solid $sc2;
+    background-color: transparent;
+    color: $sc2;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 22px;
+    cursor: pointer;
+    transition: 0.3s;
+  
+    &:hover{
+      background-color: $sc2;
+      color: #fff;
+    }
+  }
+
+  &--ghost-reverse{
+    border: 2px solid #fff;
+    color: #fff;
+
+    &:hover{
+      background-color: #fff;
+      color: $sc2; 
+    }
+  }
+}
+
+@keyframes loading{
+  0%{transform: translate(-50%, -50%) rotate(0deg);}
+  100%{transform: translate(-50%, -50%) rotate(360deg);}
+}

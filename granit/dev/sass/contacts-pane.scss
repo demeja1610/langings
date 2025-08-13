@@ -1,0 +1,75 @@
+.contacts-pane{
+  width: 380px;
+  background-color: #ffffff;
+  position: absolute;
+  top: 80px;
+  right: 25.5%;
+  background-color: #fff;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  padding: 60px;
+  padding-bottom: 10px;
+
+  &__title{
+    color: #292929;
+    font-family: "Gotham Pro";
+    font-size: 20px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 50px;
+  }
+
+  &__phone{
+    color: #292929;
+    font-family: "Gotham Pro";
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 30px;
+    text-transform: uppercase;
+    text-decoration: none;
+
+    &:nth-child(3){
+      margin-bottom: 30px;
+    }
+  }
+
+  &__adress{
+    color: #292929;
+    font-family: "Gotham Pro";
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    margin-bottom: 40px;
+  }
+
+  &__email{
+    color: #292929;
+    font-family: "Gotham Pro";
+    font-size: 14px;
+    font-weight: 400;
+    text-decoration: underline;
+
+    margin-bottom: 20px;
+  }
+
+  a{
+    margin-left: 30px;
+    position: relative;
+  }
+
+  &__icon{
+    position: absolute;
+    top: 50%;
+    left: -30px;
+    transform: translateY(-50%);
+  }
+
+  &--active{
+    animation: fadeIn 0.3s ease both;
+  }
+
+  &--disabled{
+    animation: fadeOut 0.3s ease both;
+  }
+}

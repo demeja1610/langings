@@ -1,0 +1,41 @@
+@charset "UTF-8";
+/*!
+ * Accordion v2.8.0
+ * Simple accordion created in pure Javascript.
+ * https://github.com/michu2k/Accordion
+ *
+ * Copyright 2017-2019 Michał Strumpf
+ * Published under MIT License
+ */
+.ac {
+  box-sizing: border-box;
+
+  // Question class
+  > .ac-q {
+    text-decoration: none;
+    display: block;
+    cursor: pointer;
+    position: relative;
+  }
+
+  // Answer class
+  > .ac-a {
+    overflow: hidden;
+    transition-property: all;
+    transition-timing-function: ease;
+  }
+
+  // Hide content when Javascript is enabled
+  &.js-enabled {
+    > .ac-a {
+      visibility: hidden;
+    }
+  }
+
+  // Active class
+  &.is-active {
+    > .ac-a {
+      visibility: visible;
+    }
+  }
+}

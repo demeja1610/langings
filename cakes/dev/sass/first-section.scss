@@ -1,0 +1,140 @@
+.first-section{
+  position: relative;
+
+  &__title{
+    font-size: 78px;
+    line-height: 70px;
+    letter-spacing: 0.44px;
+    margin-bottom: 55px;
+  }
+
+  &__subtitle{
+    margin-top: 10px;
+    font-size: 41px;
+    font-weight: 400;
+    line-height: 41px;
+  }
+
+  &__pick-cake{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 226px;
+    height: 51px;
+    text-align: center;
+    text-decoration: none;
+    margin-bottom: 130px;
+  }
+
+  &__advantages{
+    display: flex;
+  }
+
+  &__advantage{
+    display: flex;
+    align-items: center;
+    margin-right: 60px;
+
+    &-image{
+      margin-right: 10px;
+    }
+
+    &-text{
+      color: #000000;
+      font-family: Circe;
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 18px;
+    }
+
+    &:last-child{
+      margin-right: 0;
+    }
+  }
+
+  .container{
+    padding-top: 155px;
+    padding-bottom: 196px;
+    background-image: url(../images/minified/cake--one.png);
+    background-repeat: no-repeat;
+    background-position: right top;
+    background-size: contain;
+  }
+}
+
+
+@media(max-width: 1180px){
+  .first-section{
+
+    &__title{
+      font-size: 60px;
+      font-weight: 700;
+      line-height: 55px;
+    }
+
+    &__subtitle{
+      margin-top: 3px;
+      font-size: 36px;
+      font-weight: 400;
+    }
+
+    .container{
+      padding-top: 100px;
+      padding-bottom: 120px;
+      background-size: unset ;
+      background-image: url(../images/minified/cake--one-tablet.png);
+      background-position: right center;
+    }
+
+    &__pick-cake{
+      margin-bottom: 70px;
+    }
+  }
+}
+
+@media(max-width: 850px){
+  .first-section{
+
+    .container{
+      background-position: right -130px center;
+    }
+  }
+}
+
+@media(max-width: 700px){
+  .first-section{
+
+    .container{
+      background-image: url(../images/minified/cake--one-mobile.png);
+      background-position: center top -200px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding-top: 140px;
+      padding-bottom: 100px;
+    }
+
+    &__title{
+      text-align: center;
+      margin-bottom: 25px;
+    }
+
+    &__pick-cake{
+      margin-bottom: 50px;
+    }
+  }
+}
+@media(max-width: 560px){
+  .first-section{
+
+    &__advantages{
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    &__advantage{
+      margin-right: 0;
+      margin-bottom: 20px;
+    }
+  }
+}

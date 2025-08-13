@@ -1,0 +1,16 @@
+@import 'foundation/variables.scss';
+@import 'foundation/animations.scss';
+
+@import 'object/objects/container.scss';
+@import 'object/objects/list.scss';
+@import 'object/objects/pagination.scss';
+@import 'object/objects/root.scss';
+@import 'object/objects/slide.scss';
+@import 'object/objects/slider.scss';
+@import 'object/objects/spinner.scss';
+@import 'object/objects/track.scss';
+
+@import 'object/modifiers/draggable.scss';
+@import 'object/modifiers/fade.scss';
+@import 'object/modifiers/rtl.scss';
+@import 'object/modifiers/ttb.scss';

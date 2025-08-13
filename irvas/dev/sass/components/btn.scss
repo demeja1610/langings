@@ -1,0 +1,53 @@
+.btn{
+    box-shadow: 0 2px 20px rgba(255, 153, 0, 0.4);
+    border-radius: 10px;
+    border: 1px solid $btn-bg-light;
+    background-image: $btn-gradient;
+    color: $text-color;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 22px;
+    text-transform: uppercase;
+    padding: 0;
+    transition: .3s;
+    position: relative;
+    overflow: hidden;
+    padding: 25px 35px;
+    cursor: pointer;
+
+    &::before{
+        content: "";
+        width: 20px;
+        height: 150%;
+        background: rgba(255,255,255, 0.5);
+        filter: blur(10px);
+        position: absolute;
+        top: 50%;
+        left: -50%;
+        transform: translate(-50%, -50%) rotate(30deg);
+        transition: .3s;
+    }
+
+    &:hover{
+
+        &::before{
+            top: 50%;
+            left: 120%;
+            transform: translate(-50%, -50%) rotate(30deg);
+        }
+    }
+
+    &:active{
+        background-image: linear-gradient(to top, #ffed26 0%, #ffb400 100%) !important;
+    }
+    
+    &--large{
+
+    }
+}
+
+@media(max-width: 360px){
+    .btn{
+        font-size: 16px;
+    }
+}

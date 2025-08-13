@@ -1,0 +1,32 @@
+@media(max-width: 950px){
+  html  {
+    
+    &.active-menu{
+      
+      .main-header{
+        transform: translateX(0);
+      }
+
+      .header-toggler{
+        z-index: 12;
+        background-color: transparent;
+
+        &__icon{
+          background-color: transparent;
+
+          &::before{
+            transform: translate(0) rotate(-45deg);
+          }
+
+          &::after{
+            transform: translate(0) rotate(45deg);
+          }
+        }
+      }
+
+      .overlay{
+        z-index: 11;
+      }
+    }
+  }
+}

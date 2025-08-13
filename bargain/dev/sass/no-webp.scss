@@ -1,0 +1,31 @@
+.no-webp{
+
+  body{
+      background-image: url(../images/background.png);
+  }
+
+  .first-section{
+      background-image: url(../images/persefona.png);
+  }
+
+  .second-section{
+      background-image: url(../images/bg-2.png) !important;
+  }
+
+  .fourth-section{
+      background-image: url(../images/bg-4.png) !important;
+  }
+
+  .testimonials{
+
+      &__item{
+          
+          background-image: none;
+          background-color: rgba(#281F48, 0.8);
+      }
+  }
+
+  picture>source[type="image/webp"]{
+      display: none;
+  }
+}

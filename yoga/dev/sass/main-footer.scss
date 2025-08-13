@@ -1,0 +1,67 @@
+.main-footer{
+    background-color: #383838;
+    padding: 25px;
+
+    .row{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    &__all{
+        color: #ffffff;
+        font-family: "Muller Regular";
+        font-size: 12px;
+        font-weight: 400;
+
+        &-link{
+            color: #ffffff;
+            font-family: "Muller Bold";
+            font-size: 18px;
+            font-weight: 700;
+            text-decoration: underline
+        }
+    }
+
+    .navbar-brand{
+        margin-right: 40px;
+
+        &__logo{
+            width: 50px;
+            height: 65px;
+            display: block;
+
+            img,source{
+                width: 100%;
+                height: auto;
+            }
+        }
+    }
+
+    &__ip{
+        color: #ffffff;
+        font-family: "Muller Regular";
+        font-size: 12px;
+        font-weight: 400;
+    }
+}
+
+@media(max-width: 767px){
+    .main-footer{
+        
+        .row{
+            flex-direction: column;
+
+            >.wrapper{
+                width: 100%;
+                margin-bottom: 25px;
+                justify-content: center;
+            }
+        }
+
+        &__ip{
+            width: 100%;
+            text-align: center;
+        }
+    }
+}

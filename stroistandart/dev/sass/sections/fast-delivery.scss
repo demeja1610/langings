@@ -1,0 +1,125 @@
+.fast-delivery{
+  padding-top: 170px;
+  padding-bottom: 120px;
+  background-image: url(../images/webp/bg1.webp);
+  background-position: bottom center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-color: $sc2;
+  position: relative;
+
+  &::before{
+    content:"";
+    background-color: rgba(#000, 0.6);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__title{
+    color: #ffffff;
+    font-size: 36px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 30px;
+    position: relative;
+    z-index: 1;
+  }
+
+  &__desc{
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 22px;
+    margin-bottom: 15px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .contact-phone{
+    width: 100%;
+    position: relative;
+    z-index: 1;
+    font-size: 20px;
+    margin-bottom: 45px;
+  }
+
+  &__buttons{
+    display: flex;
+    color: #ffffff;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+
+    .btn{
+      min-width: 220px;
+      text-align: center;
+
+      &--ghost{
+
+        &-reverse{
+          padding: 13px 25px;
+          font-size: 16px;
+          font-weight: 500;
+          line-height: 22px;
+          text-decoration: none;
+          position: relative;
+        }
+      }
+    }
+
+    >span{
+      margin-right: 15px;
+      font-size: 14px;
+    }
+  }
+
+  .btn{
+    margin-right: 15px;
+  }
+
+}
+
+@media(max-width: 580px){
+  .fast-delivery{
+    padding: 80px 0;
+
+    &__title{
+      text-align: center;
+    }
+
+    &__desc{
+      text-align: center;
+    }
+
+    .contact-phone{
+      justify-content: center;
+    }
+
+    &__buttons{
+      flex-direction: column;
+
+      .btn{
+        margin-bottom: 20px;
+        margin-right: 0;
+      }
+
+      span{
+        margin-bottom: 20px;
+        margin-right: 0;
+      }
+    }
+  }
+}
+
+@media(max-width: 380px){
+  .fast-delivery{
+    padding: 50px 0;
+
+    &__desc{
+      font-size: 14px;
+    }
+  }
+}

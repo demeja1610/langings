@@ -1,0 +1,73 @@
+// libs
+@import 'libs/animation.scss';
+
+// components
+@import 'main-nav.scss';
+@import 'menu.scss';
+@import 'logo.scss';
+@import 'open-menu-btn.scss';
+@import 'contact-us-btn.scss';
+@import 'section-title.scss';
+@import 'section-subtitle.scss';
+@import 'slider.scss';
+@import 'employee-name.scss';
+@import 'rating.scss';
+@import 'input-text_and_email.scss';
+@import 'textarea.scss';
+@import 'send-btn.scss';
+@import 'social-links.scss';
+@import 'to-up-btn.scss';
+@import 'modal.scss';
+@import 'success-modal.scss';
+@import 'error-modal.scss';
+@import 'overlay.scss';
+@import 'submit-close-modal.scss';
+
+// sections
+@import 'sections/page-header.scss';
+@import 'sections/about-us.scss';
+@import 'sections/contacts.scss';
+@import 'sections/features.scss';
+@import 'sections/partners.scss';
+@import 'sections/services.scss';
+@import 'sections/team.scss';
+@import 'sections/testimonial.scss';
+@import 'sections/page-footer.scss';
+
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body{
+	overflow-x: hidden;
+}
+
+.container{
+	width: 100%;
+	max-width: 1440px;
+	margin: 0 auto;
+	overflow-x: hidden;
+}
+
+.transparent-overlay{
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	top: 0;
+	left: 0;
+	z-index: 2;
+}
+
+.dis-b-anim{
+	animation: display-block-transition 0.3s forwards;
+}
+
+.dis-n-anim{
+	animation: display-none-transition 0.3s forwards;
+}
+
+.dis-n{
+	animation: display-none-transition 0.0s forwards;
+}

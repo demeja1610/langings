@@ -1,0 +1,143 @@
+.order-section{
+  @include container(940);
+  padding-top: 60px;
+  padding-bottom: 75px;
+  background-color: #ecf3f8;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: top center;
+  display: flex;
+  justify-content: flex-end;
+
+  &__sale{
+    width: 160px;
+    height: 160px;
+    margin-right: 25%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #fff;
+    border-radius: 50%;
+
+    &-percent{
+      font-size: 17px;
+      color: #68b0c9;
+      font-weight: 700;
+      margin-bottom: 15px;
+      text-align: center;
+    }
+
+    &-del{
+      text-decoration: line-through;
+      font-size: 14px;
+      color: #1e1e1e;
+      font-weight: 300;
+      margin-bottom: 10px;
+      text-align: center;
+      border-bottom: 1px solid #e8e8e8;
+      padding: 7px 22px;
+    }
+
+    &-ins{
+      font-size: 24px;
+      color: #d04545;
+      font-weight: 700;
+      text-align: center;
+    }
+  }
+
+  &__form{
+    display: flex;
+    align-items: center;
+
+    svg{
+      fill: #68b0c9;
+    }
+
+    &-content{
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    &-title{
+      color: $text-black;
+      font-size: 20px;
+      text-align: center;
+      line-height: 20px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    &-subtitle{
+      color: #68b0c9;
+      background-color: #fff;
+      font-weight: 700;
+      margin-bottom: 30px;
+    }
+
+    .input-text{
+      margin-bottom: 20px;
+    }
+  }
+}
+
+@media(max-width: 970px){
+  .order-section{
+    padding: 30px 15px;
+  }
+}
+
+@media(max-width: 670px){
+  .order-section{
+    justify-content: center;
+    background-position: center left;
+    
+    &__sale{
+      display: none;
+    }
+  }
+}
+
+@media(max-width: 570px){
+  .order-section{
+    background-position: center center;
+
+    &__form{
+      width: 100%;
+      align-items: center;
+      padding: 0 30px;
+      justify-content: center;
+    }
+  }
+}
+
+@media(max-width: 470px){
+  .order-section{
+   
+    &__form{
+
+      &-content{
+        width: 100%;
+      }
+
+      .input-text, .btn{
+        width: 100%;
+      }
+    }
+  }
+}
+
+@media(max-width: 370px){
+  .order-section{
+   
+    &__form{
+      padding: 0 15px;
+
+      svg{
+        display: none;
+      }
+    }
+  }
+}

@@ -1,0 +1,74 @@
+.seventh-section{
+    padding: 80px 0;
+
+    &__title{
+        margin-bottom: 100px;
+    }
+
+    &__desc{
+        margin-bottom: 25px;
+        font-family: "Muller Light";
+        font-size: 18px;
+        font-weight: 400;
+    }
+
+    &__programm{
+        margin-bottom: 30px;
+
+        &:last-child{
+            margin-bottom: 0;
+        }
+
+        &-title{
+            margin-top: 35px;
+            color: #000000;
+            font-family: "Muller Medium";
+            font-size: 24px;
+            font-weight: 400;
+            margin-bottom: 60px;    
+        }
+
+        &-image{
+            margin-right: 40px;
+        }
+    }
+}
+
+@media(max-width: 991px){
+    .seventh-section{
+        padding: 30px 0;
+
+        &__title{
+            margin-bottom: 50px;
+        }
+
+        &__desc{
+
+            br{
+                display: none;
+            }
+        }
+    }
+}
+
+@media(max-width: 575px){
+    .seventh-section{
+        
+        &__programm{
+            flex-direction: column;
+
+            &-image{
+                margin-right: 0;
+                margin-bottom: 20px;
+            }
+
+            &-desc{
+                text-align: center;
+
+                br{
+                    display: none;
+                }
+            }
+        }
+    }
+}

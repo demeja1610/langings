@@ -1,0 +1,65 @@
+.main-nav{
+    display: flex;
+    width: 100%;
+    background-image: url(../images/svg/main-header-bg.svg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+
+    &__list{
+        width: 100%;
+        display: flex;
+        align-items: center;
+        position: relative;
+        justify-content: space-between;
+        list-style: none;
+    }
+
+    &__item{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        &-wrapper{
+            display: flex;
+        }
+    }
+
+    &__link{
+        color: #c69c6d;
+        font-family: "Proxima Nova";
+        font-size: 20px;
+        font-weight: 300;
+        line-height: 27px;
+        text-transform: uppercase;
+        text-decoration: none;
+        padding: 30px;
+        transition: .3s;
+
+        &:hover{
+            background-color: rgba(#c69c6d, 0.4);
+        }
+    }
+}
+
+@media(max-width: 920px){
+    .main-nav{
+        background-image: unset;
+        
+        &__list{
+            flex-direction: column;
+            justify-content: flex-start;
+        }
+
+        &__link{
+            padding: 20px;
+        }
+
+        &__item{
+
+            &-wrapper{
+                flex-direction: column;
+            }
+        }
+    }
+}

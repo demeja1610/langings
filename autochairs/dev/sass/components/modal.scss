@@ -1,0 +1,94 @@
+.modal{
+  position: fixed;
+  top: 50%;left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 11;
+  background-color: #fff;
+  box-shadow: 0 0 38px rgba(104, 176, 201, 0.34);
+  border-radius: 20px;
+  opacity: 0;
+  animation: fadeIn 0.3s ease both;
+  padding: 40px 28px;
+  display: flex;
+  min-width: 290px;
+
+  .recaptcha{
+    margin-bottom: 15px;
+  }
+
+  &__close{
+    width: 24px;
+    height: 24px;
+    position: absolute;
+    right: 0;
+    top: -34px;
+    border:none;
+    background-color: transparent;
+    cursor: pointer;
+    transition: 0.3s;
+
+    &::before, &::after{
+      content: "";
+      width: 24px;
+      height: 3px;
+      background-color: #5ea5bd;
+      position: absolute; 
+      top: 50%;
+      left: 50%;
+    }
+
+    &::before{
+      transform: translate(-50%, -50%) rotate(-45deg);
+    }
+    &::after{
+      transform: translate(-50%, -50%) rotate(45deg);
+    }
+
+    &:hover{
+      transform: rotate(90deg);
+    }
+  }
+
+  &__title{
+    color: #5892a6;
+    font-size: 20px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 14px;
+  }
+
+  &__subtitle{
+    color: #000;
+    font-size: 16px;
+    font-weight: 300;
+    text-align: center;
+  }
+
+  &__form{
+    display: flex;
+    flex-direction: column;
+
+    .input-text{
+      margin-top: 20px;
+      margin-bottom: 15px;
+    }
+
+    .btn{
+      padding: 17px 20px;
+    }
+  }
+
+  &--disabled{
+    animation: fadeOut 0.3s ease forwards;
+  }
+
+  &.dn{
+    display: none;
+  }
+}
+
+@media(max-width: 720px){
+  .modal{
+    padding: 20px 14px;
+  }
+}

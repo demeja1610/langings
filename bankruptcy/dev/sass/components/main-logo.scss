@@ -1,0 +1,32 @@
+.main-logo{
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+
+    &__image{
+        margin-right: 15px;
+    }
+
+    &__name{
+        color: #000000;
+        font-family: "Chift Display";
+        font-size: 15px;
+        font-weight: 700;
+        text-transform: uppercase;
+        line-height: 20px;
+    }
+}
+
+@media(max-width: 450px){
+    .main-logo{
+
+        &__image{
+            height: 30px;
+            margin-right: 5px;
+        }
+
+        &__name{
+            font-size: 12px;
+        }
+    }
+}

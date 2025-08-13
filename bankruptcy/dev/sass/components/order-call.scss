@@ -1,0 +1,46 @@
+.order-call{
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-grow: 1;
+
+    &__phone{
+        margin-right: 30px;
+        color: #000000;
+        font-family: "Chift Display";
+        font-size: 18px;
+        font-weight: 700;
+        line-height: 18px;
+        text-decoration: none;
+        position: relative;
+
+        &::after {
+            background-color: #000;
+            display: block;
+            content: "";
+            height: 2px;
+            width: 0%;
+            left:50%;
+            position:absolute;
+            transition: width .3s ease-in-out;
+            transform:translateX(-45%);
+        }
+        &:hover::after{
+            width: 110%;
+        }
+    }
+}
+
+@media(max-width: 360px){
+    .order-call{
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        justify-content: center;
+        flex-grow: 1;
+
+        &__phone{
+            margin-bottom: 10px;
+        }
+    }
+}

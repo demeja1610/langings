@@ -1,0 +1,21 @@
+.send-btn{
+	width: 244px;
+	height: 53px;
+	border: none;
+	border-radius: 2px;
+	background-color: #6eeee4;
+	outline: none;
+	color:rgba(0, 0, 0, 0.7);
+	font-family: Montserrat,serif;
+	font-size: 18px;
+	font-weight: 700;
+	line-height: 28px;
+	text-transform: uppercase;
+	letter-spacing: 2.16px;
+	cursor: pointer;
+	transition: .3s;
+	&:hover{
+		background-color:#7DF9FF;
+		color:rgba(0, 0, 0, 0.75);
+	}
+}

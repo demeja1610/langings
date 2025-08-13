@@ -1,0 +1,120 @@
+.slider{
+  width: 100%;
+  overflow: hidden;
+
+  &__wrapper{
+    width: 100%;
+    max-width: 825px;
+    position: relative;
+  }
+
+  &__viewport{
+    transition: 1s ease;
+  }
+
+  &__item{
+    width: 100%;
+
+    &-wrapper{
+      display: inline;
+      float: left;
+    }
+  }
+  
+  &__controls{
+    width: 40px;
+    height: 40px;
+    background-image: url(../images/arrow.svg);
+    background-repeat: no-repeat;
+    background-position: center center;
+    border-radius: 50%;
+    border: none;
+    background-color: transparent;
+    position: absolute;
+    top: 50%;
+    outline: none;
+    cursor: pointer;
+
+    &--prev{
+      left: -90px;
+      transform: translateY(-50%) rotate(180deg);
+    }
+
+    &--next{
+      right: 0;
+      transform: translateY(-50%);
+    }
+  }
+
+  &__counter{
+    position: absolute;
+    bottom: -25px;
+    right: 0;
+    opacity: 0.7;
+    color: #2f2f2f;
+    font-family: Circe;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 25.62px;
+  }
+
+  &__dots{
+    display: flex;
+    justify-content: center;
+    display: none;
+    
+    &-item{
+      width: 12px;
+      height: 12px;
+      background-color: $main-color;
+      border: none;
+      border-radius: 50%;
+      outline: none;
+      transition: 0.3;
+      margin-right: 5px;
+      position: relative;
+      cursor: pointer;
+
+      &:last-child{
+        margin-right: 0;
+      }
+
+      &:hover, &:focus{
+        transform: scale(1.2);
+      }
+
+      &--active{
+        transform: scale(1.2);
+        
+        &::before{
+          content: "";
+          width: 6px;
+          height: 6px;
+          background-color: #fff;
+          position: absolute;
+          top: 50%;
+          left: 50%;
+          transform: translate(-50%, -50%);
+          border-radius: 50%;
+        }
+      }
+    }
+  }
+}
+
+@media(max-width: 670px){
+  .slider{
+
+    &__dots{
+      display: flex;
+    }
+
+    &__controls{
+      display: none;
+    }
+
+    &__counter{
+      bottom: 0px;
+    }
+  }
+}

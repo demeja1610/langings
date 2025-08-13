@@ -1,0 +1,62 @@
+.main-footer{
+    padding-top: 35px;
+    padding-bottom: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    &__copy{
+        padding: 0 10px;
+
+        span{
+            display: block;
+            margin-top: 10px;
+        }
+    }
+
+    .logo{
+
+        &__image{
+            margin-right: 0;
+        }
+    }
+
+    &__contacts{
+        padding: 0 10px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    &__phone{
+        @extend .order-call__phone;
+        margin-bottom: 10px;
+    }
+
+    &__email{
+        width: 100%;
+        text-align: right;
+        @extend .order-call__btn;
+    }
+}
+
+@media(max-width: 660px){
+    .main-footer{
+        flex-direction: column;
+
+        .logo{
+            order: -1;
+            margin-bottom: 10px;
+        }
+
+        &__copy{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+        &__email{
+            text-align: center;
+        }
+    }
+}

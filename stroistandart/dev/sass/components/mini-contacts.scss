@@ -1,0 +1,35 @@
+.mini-contacts{
+  display: flex;
+  align-items: center;
+
+  &__phone{
+    color: $sc2;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 22px;
+    text-transform: uppercase;
+    text-align: center;
+    margin-right: 30px;
+    text-decoration: none;
+    transition: .3s;
+
+    &:hover{
+      color: lighten($sc2, 20%);
+    }
+
+    &:active{
+      color: $sc1;
+    }
+  }
+}
+
+@media(max-width: 950px){
+  .mini-contacts{
+    flex-direction: column;
+
+    &__phone{
+      margin-right: 0;
+      margin-bottom: 15px;
+    }
+  }
+}

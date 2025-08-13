@@ -1,0 +1,59 @@
+.contacts-pane{
+  width: 380px;
+  background-color: #ffffff;
+  position: absolute;
+  top: 80px;
+  right: 25.5%;
+  background-color: #fff;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  padding: 30px;
+
+  &__title{
+    color: $sc2;
+    font-size: 20px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+
+  &__phone, &__adress, &__email{
+    color: $sc2;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 30px;
+    text-decoration: none;
+    margin-bottom: 10px;
+
+    &:last-child{
+      margin-bottom: 0;
+    }
+  }
+
+  a{
+    margin-left: 30px;
+    position: relative;
+  }
+
+  &__icon{
+    position: absolute;
+    top: 50%;
+    left: -30px;
+    transform: translateY(-50%);
+  }
+
+  &--active{
+    animation: fadeIn 0.3s ease both;
+  }
+
+  &--disabled{
+    animation: fadeOut 0.3s ease both;
+  }
+}
+
+@media(max-width: 450px){
+  .contacts-pane{
+    padding: 35px 15px;
+  }
+}

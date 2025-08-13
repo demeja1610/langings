@@ -1,0 +1,184 @@
+.testimonial{
+	position: relative;
+	background-color: #f9fbfb;
+	padding-top: 70px;
+	padding-bottom: 70px;
+
+	&__title{
+		margin-bottom: 7px;
+	}
+
+	&__subtitle{
+		margin-bottom: 70px;
+	}
+
+	&__rating{
+		display: flex;
+	
+		&-star{
+			margin-right: 7px;
+			fill: #f2da3b;
+			transition: .3s;
+		}
+		
+		&:last-child{
+			margin-right: 0;
+		}
+	}
+
+	&__slider{
+
+		&-item{
+			display: flex;
+			align-items: center;
+			justify-content: center;
+		}
+
+		&-image{
+			margin-right: 120px;
+			position: relative;
+
+			img, source{
+				z-index: 1;
+				position: relative;
+			}
+		}
+
+		&-quote{
+			max-width: 666px;
+			background-color: #eaebed;
+			padding: 100px 80px 70px 80px;
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+	
+			& .employee-name{
+				text-align: center;
+				margin-bottom: 20px;
+			}
+	
+			&-text{
+				width: 100%;
+				color: $s1;
+				font-family: Raleway, sans-serif;
+				font-size: 16px;
+				font-weight: 400;
+				line-height: 27px;
+				letter-spacing: 0.96px;
+				text-align: center;
+				margin-bottom: 28px;
+			}
+		}
+
+		.splide{
+			
+			&__pagination{
+				padding-top: 25px;
+			}
+
+			&__arrows{
+				position: absolute;
+				bottom: -53px;
+				right: calc(53px * 2 + 29px);
+			}
+		}
+	}
+}
+
+@media(max-width:1110px){
+	.testimonial{
+		
+		&__slider{
+
+			&-quote{
+				padding: 30px;
+			}
+		}
+	}
+}
+
+@media (max-width:900px){
+	.testimonial{
+		
+		&__slider{
+
+			&-item{
+				align-items: flex-start;
+			}
+
+			&-image{
+				margin-right: 30px;
+			}
+		}
+	}
+}
+
+@media (max-width:768px){
+	.testimonial{
+		padding-top: 30px;
+		padding-bottom: 75px;
+
+		&__subtitle{
+			margin-bottom: 30px;
+		}
+		
+		&__slider{
+
+			&-item{
+				flex-direction: column;
+				align-items: center;
+			}
+
+			&-image{
+				margin-right: 0px;
+				margin-bottom: 30px;
+			}
+
+			.splide{
+
+				&__arrows{
+					display: none;
+				}
+
+				&__pagination{
+					bottom: -65px;
+					width: 100%;
+					right: 0;
+					display: flex;
+					justify-content: center;
+				}
+			}
+		}
+	}
+}
+
+@media (max-width:500px){
+	.testimonial{
+		
+		&__slider{
+
+			&-item{
+				flex-direction: column;
+				align-items: center;
+			}
+
+			&-image{
+				width: 290px;
+				margin-bottom: 15px;	
+			}
+
+			&-quote{
+				padding: 15px;
+
+				.employee-name{
+					margin-bottom: 5px;
+					line-height: 1;
+				}
+
+				&-text{
+					margin-bottom: 10px;
+				}
+			}
+		}
+	}
+}

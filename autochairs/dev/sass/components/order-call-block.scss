@@ -1,0 +1,19 @@
+.order-call-block{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+
+  &__link{
+    color: $text-black;
+    font-weight: 700;
+    font-size: 24px;
+    text-decoration: none;
+    margin-bottom: 5px;
+  }
+
+  &__trigger{
+    color: $main-color;
+    text-decoration: underline;
+    font-size: 14px;
+  }
+}

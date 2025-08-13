@@ -1,0 +1,15 @@
+.submit-close-modal{
+	width: 150px;
+	height: 40px; 
+	font-family: inherit;
+	font-weight: 700;
+	font-size: 18px;
+	color: #fff;
+	border: none;
+	background-color: #3DB863;
+	cursor: pointer;
+	transition: .3s;
+		&:hover, &:hover:focus{
+			background-color: lighten(#3DB863, 10%);
+		}
+}

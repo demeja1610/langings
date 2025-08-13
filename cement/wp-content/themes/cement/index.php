@@ -1,0 +1,9 @@
+<?php 
+	get_header();
+	get_template_part('template-parts/fast-delivery');
+	get_template_part('template-parts/advantages');
+	get_template_part('template-parts/popular');
+	get_template_part('template-parts/delivery');
+	get_template_part('template-parts/map');
+	get_footer(); 
+?>

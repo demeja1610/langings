@@ -1,0 +1,308 @@
+.advantages{
+  
+  .container{
+    background-image: url(../images/minified/advantages-bg.png);
+    background-repeat: no-repeat;
+    background-position: top left;
+    background-size: cover;
+    padding-bottom: 220px;
+  }
+
+  &__title{
+    color: #2d2829;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 33px;
+    text-align: center;
+  }
+
+  &__subtitle{
+    margin-top: 30px;
+    color: #32313d;
+    font-size: 35px;
+    font-weight: 400;
+  }
+
+  &__item{
+    position: relative;
+
+    &-image{
+      position: absolute;
+    }
+
+    &-img{
+      margin-right: 20px;
+      width: 68px;
+
+      img,source{
+        width: 68px;
+      }
+    }
+
+    &-paragraph{
+      color: #000000;
+      font-family: Circe;
+      font-size: 20px;
+      font-weight: 400;
+      margin-bottom: 25px;
+
+      &:last-child{
+        margin-bottom: 0;
+      }
+    }
+
+    &-subtitle{
+      color: #32313d;
+      font-size: 35px;
+      font-weight: 400;
+      margin-top: 20px;
+      margin-bottom: 10px;
+    }
+
+    &--text-right{
+
+      >.advantages__item-image{
+        top: -120px;
+        left: -75px;
+      }
+
+      .advantages__item-content{
+        padding-left: 50%;
+      }
+    }
+
+    &--one{
+      margin-top: 130px;
+      margin-bottom: 206px;
+
+      .advantages__item-title{
+        color: #000000;
+        font-family: Circe;
+        font-size: 20px;
+        font-weight: 700;
+        margin-bottom: 3px;
+      }
+
+      .advantages__item-content{
+        display: flex;
+        align-items: flex-start;
+        flex-direction: column;
+
+        >.wrapper{
+          display: flex;
+          margin-bottom: 15px;
+        }
+      }
+    }
+
+    &--two{
+      padding-top: 206px;
+
+      .advantages__item-content{
+        padding-left: 0;
+      }
+
+      .advantages__item-title{
+        color: #2d2829;
+        font-size: 40px;
+        font-weight: 700;
+        line-height: 33px;
+      }
+      .advantages__item-paragraph{
+        color: #000000;
+        font-family: Circe;
+        font-size: 20px;
+        font-weight: 400;
+        line-height: 24px;
+        font-weight: bold;
+      }
+    }
+  }
+}
+
+@media(max-width:1180px){
+
+  .advantages{
+    
+    &__item{
+
+      &--one{
+        margin-bottom:0;
+      }
+    }
+
+    &__title{
+      
+    }
+    
+    .container{
+      background-size: contain;
+      padding-bottom: 50px;
+      background-position: top center;
+    }
+  }
+}
+
+@media(max-width:1020px){
+
+  .advantages{
+
+    &__item{
+
+      &--one{
+        margin-top: 80px;
+      }
+    }
+  }
+}
+
+@media(max-width:940px){
+  .advantages{
+
+    &__title{
+      font-size: 28px;
+      line-height: 18.15px;
+    }
+
+    &__subtitle{
+      margin-top: 10px;
+      font-size: 26px;
+      line-height: 26px;
+    }
+
+    &__item{
+
+      &--one{
+        margin-top: 60px;
+
+        .advantages__item-content{
+          padding-left: 45%;
+        }
+
+        .advantages__item-title{
+          font-size: 15px;
+        }
+      }  
+
+      &--two{
+
+        .advantages__item-title{
+          font-size: 28px;
+          line-height: 28px;
+        }
+
+        .advantages__item-paragraph{
+          font-size: 14px;
+        }
+      }
+
+      &-subtitle{
+        margin-top: 5px;
+        font-size: 26px;
+        line-height: 26px;
+      }
+
+      &-paragraph{
+        font-size: 14px;
+      }
+
+      &-img{
+        width: 48px;
+
+        img,source{
+          width: 48px;
+        }
+      }
+    }
+  }
+}
+
+@media(max-width:780px){
+
+  .advantages{
+
+    &__item{
+
+      &--one{
+
+        .advantages__item-content{
+          padding-left: 35%;
+        }
+      }
+
+      &--two{
+        padding-top: 100px;
+      }
+    }
+  }
+}
+
+@media(max-width:670px){
+  .advantages{
+
+    .container{
+      background-image: url(../images/minified/cake--six.png);
+      background-position: bottom center;
+      padding: 0;
+    }
+
+    &__item{
+      padding: 0 25px;
+
+      &--one{
+        margin-top: 15px;
+        background-color: #fff;
+        padding: 15px 0;
+
+        .advantages__item-content{
+          padding: 0;
+
+          >.wrapper{
+            flex-direction: column;
+            align-items: center;
+
+            &:last-child{
+    
+              .advantages__item-img,img, source{
+                width: 84px;
+              }
+            }
+          }
+        }
+
+        .advantages__item-title, .advantages__item-paragraph{
+          text-align: center;
+        }
+      }
+
+      &--two{
+        padding-top: 40px;
+        padding-bottom: 150px;
+
+        .advantages__item-title, .advantages__item-paragraph, .advantages__item-subtitle{
+          width: 100%;
+          text-align: left;
+        }
+
+        .advantages__item-subtitle{
+          margin-bottom: 0;
+        }
+      }
+
+      &-img{
+        width: 61px;
+        margin-right: 0;
+
+        img, source{
+          width: 61px;
+        }
+      }
+
+      .advantages__item-content{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  }
+}

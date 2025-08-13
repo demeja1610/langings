@@ -1,0 +1,68 @@
+.advantages{
+    display: flex;
+    flex-wrap: wrap;
+
+    &__item{
+        width: 48%;
+        margin-right: 4%;
+        margin-bottom: 4%;
+        display: flex;
+        position: relative;
+        align-items: center;
+
+        &:nth-child(2n){
+            margin-right: 0;
+        }
+
+        &-title{
+            padding-top: 10px;
+            padding-bottom: 10px;
+            font-size: 18px;
+            color: #ffffff;
+            font-family: "Proxima Nova";
+            font-weight: 300;
+            line-height: 25px;
+            text-transform: uppercase;
+            padding-left: 12px;
+            padding-right: 12px;
+        }
+    
+        &-desc{
+            color: #ffffff;
+            font-family: "Proxima Nova";
+            font-size: 16px;
+            font-weight: 300;
+            padding-bottom: 30px;
+            padding-left: 12px;
+            padding-right: 12px;
+        }
+    }
+}
+
+@media(max-width: 850px){
+    .advantages{
+
+        &__item{
+            width: 100%;
+            margin-bottom: 2%;
+            margin-right: 0%;
+        }
+    }
+}
+
+@media(max-width: 450px){
+    .advantages{
+
+        &__item{
+            flex-direction: column;
+
+            &-title{
+                text-align: center;
+            }
+
+            &-desc{
+                text-align: center;
+            }
+        }
+    }
+}

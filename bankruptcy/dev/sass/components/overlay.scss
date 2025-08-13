@@ -1,0 +1,15 @@
+.overlay{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    min-height: 100vh;
+    background-color: rgba(#000, 0.8);
+    z-index: 9;
+    cursor: pointer;
+    animation: fadeIn 0.3s ease forwards;
+
+    &.disabled{
+        animation: fadeOut 0.3s ease forwards;
+    }
+}

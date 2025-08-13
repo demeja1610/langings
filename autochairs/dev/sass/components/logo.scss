@@ -1,0 +1,48 @@
+.logo{
+  display: flex;
+  align-items: flex-end;
+  position: relative;
+  text-decoration: none;
+  min-height: 75px;
+  height: 75px;
+
+  &__image{
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 70px;
+    height: 70px;
+    z-index: 1;
+  }
+
+  &__img{
+    width: 100%;
+    height: auto;
+  }
+
+  &__name{
+    color: #2293a8;
+    font-size: 23px;
+    font-weight: 400;
+    line-height: 22.54px;
+    font-weight: 700;
+    z-index: 2;
+    text-shadow: 0px 0px 5px #fff;
+  }
+}
+
+@media(max-width: 390px){
+  .logo{
+    min-height: 55px;
+    height: 55px;
+
+    &__image{
+      width: 50px;
+    }
+
+    &__name{
+      font-size: 18px;
+    }
+  }
+}

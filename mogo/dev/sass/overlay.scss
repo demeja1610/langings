@@ -1,0 +1,17 @@
+.overlay{
+    width: 100%;
+    height: 100%;
+    min-height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: rgba($very-light-gray, 0.8);
+    transition: .5s;
+    cursor: pointer;
+    z-index: 10;
+    opacity: 0;
+
+    &.active{
+        opacity: 1;
+    }
+}

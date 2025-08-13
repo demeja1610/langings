@@ -1,0 +1,222 @@
+.first-section{
+    position: relative;
+
+    &__title{
+        padding: 25px 0;
+        text-align: center;
+        background-color: #3a5896;
+        color: #ffffff;
+        font-family: "Chift Display";
+        font-size: 50px;
+        font-weight: 700;
+        text-transform: uppercase;
+        line-height: 52px;
+        position: relative;
+
+        &::before{
+            content: "";
+            width: 60px;
+            height: 60px;
+            background-color: #3a5896;
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translate(-50% , 50%) rotate(45deg);
+            z-index: 1;
+        }
+    }
+
+    &__city{
+        display: block;
+        font-size: 30px;
+        line-height: 30px;
+        position: relative;
+        z-index: 2;
+    }
+
+    &__images{
+        width: 100%;
+        max-width: 1140px;
+        position: absolute;
+        bottom: 0;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .slider{
+        overflow: unset;
+
+        &__item{
+            position: relative;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center center;
+            min-height: 480px;
+            max-height: 480px;
+            height: 100%;
+
+            &:nth-child(2){
+
+                .wrapper.container{
+                    justify-content: space-around;
+                }
+            }
+
+            &-title{
+                color: #000000;
+                font-family: "Playfair Display";
+                font-size: 26px;
+                font-weight: 700;
+                font-style: italic;
+                line-height: 36px;
+                margin-bottom: 45px;
+                z-index: 2;
+            }
+
+            >.wrapper{
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                min-height: 480px;
+                max-height: 480px;
+                height: 100%;
+            }
+        }
+    }
+
+    &__man{
+        position: relative;
+        bottom: -25px;
+    }
+
+    &__fiz, &__ur{
+        transition: 0.3s;
+        cursor: pointer;
+        text-decoration: none;
+
+        &:hover{
+            transform: scale(1.02);
+        }
+
+        &-image{
+            width: 300px;
+            display: flex;
+
+            img,source{
+                width: 100%;
+                height: auto;
+            }
+        }
+
+        &-name{
+            width: 100%;
+            display: inherit;
+            color: #000000;
+            font-family: Gilroy;
+            font-size: 20px;
+            font-weight: 400;
+            line-height: 28px;
+            text-align: center;
+        }
+    }
+}
+
+@media(max-width: 768px){
+    .first-section{
+
+        &__title{
+            font-size: 35px;
+        }
+
+        &__fiz, &__ur{
+
+            &-image{
+                width: 200px;
+            }
+        }
+    }
+}
+
+@media(max-width: 670px){
+    .first-section{
+
+        &__title{
+            padding: 15px;
+            font-size: 35px;
+            line-height: 35px;
+            position: relative;
+
+            &::before{
+                width: 40px;
+                height: 40px;
+
+            }
+        }
+
+        .slider{
+            
+            &__item{
+
+                &-title{
+                    z-index: 2;
+                    position: relative;
+                }
+
+                .detailed__consultation{
+                    margin: 0 auto;
+                }
+            }
+        }
+
+        &__city{
+            font-size: 20px;
+        }
+
+        &__man{
+            position: absolute;
+            top: 0;
+            left:0;
+            z-index: 0;
+        }
+    }
+
+}
+
+@media(max-width: 650px){
+    .first-section{
+
+        &__title{
+            padding-bottom: 25px;
+
+            &::before{
+                display: none;
+            }
+        }
+    }
+}
+
+@media(max-width: 540px){
+    .first-section{
+
+        &__fiz, &__ur{
+            
+            &-image{
+                width:150px;
+            }
+        }
+        &__fiz{
+            margin-right: 50px;
+        }
+    }
+}
+@media(max-width: 375px){
+    .first-section{
+
+        &__fiz, &__ur{
+            
+            &-image{
+                width: 120px;
+            }
+        }
+    }
+}

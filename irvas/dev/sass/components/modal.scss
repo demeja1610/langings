@@ -1,0 +1,92 @@
+.modal{
+    background-color: #fff;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    border-radius: 22px;
+    opacity: 0;
+    padding: 15px;
+    z-index: 11;
+    
+    &.active{
+        animation: fadeIn 0.3s forwards;
+    }
+
+    .contact-form{
+        min-width: 280px;
+
+        &__title{
+            font-size: 20px;
+            color: $text-color-2;
+            font-weight: 700;
+            margin-bottom: 20px;
+
+            strong{
+                margin-top: 7px;
+                display: block;
+                font-size: 24px;
+                font-weight: 700;
+            }
+        }
+    }
+    
+    &__close{
+        width: 20px;
+        height: 20px;
+        position: absolute;
+        top: 0px;
+        right: 0px;
+        transform: translate(25px, -25px);
+        background-color: transparent;
+        border: none;
+        cursor: pointer;
+        outline: none;
+        transition: .3s;
+
+        &:hover{
+            transform: translate(25px, -25px) scale(1.1);
+
+            &::before, &::after{
+                box-shadow: 0 0 5px #fff;
+            }
+        }
+
+        &::before, &::after{
+            content: "";
+            width: 20px;
+            height: 2px;
+            position: absolute; 
+            top: 50%;
+            left: 50%;
+            background-color: #fff;
+        }
+
+        &::before{
+            transform: translate(-50%, -50%) rotate(45deg);
+        }
+
+        &::after{
+            transform: translate(-50%, -50%) rotate(-45deg);
+        }
+    }
+
+    &__content{
+        width: 100%;
+    }
+}
+
+@media(max-width: 450px){
+    .modal{
+        padding: 15px 0;
+
+        &__close{
+            transform: translate(0, -25px);
+
+            &:hover{
+                transform: translate(0, -25px) scale(1.1);
+            }
+        }
+    }
+}

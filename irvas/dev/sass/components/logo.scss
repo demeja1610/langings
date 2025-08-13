@@ -1,0 +1,15 @@
+.logo{
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  color: $site-color-light;
+  padding: 0 15px;
+
+  &__image{
+    margin-right: 25px;
+  }
+
+  &-text{
+    color: $site-color-light;
+  }
+}

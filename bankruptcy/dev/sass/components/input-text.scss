@@ -1,0 +1,26 @@
+.input-text{
+    height: 55px;
+    border-radius: 28px;
+    border: 1px solid #e8e8e8;
+    background-color: #ffffff;
+    text-align: center;
+    color: #000;
+    font-family: Gilroy;
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 22px;
+    outline: none;
+
+    ::-webkit-input-placeholder {
+        font-size: 13px;
+    }
+    ::-moz-placeholder {
+         font-size: 13px;
+    }
+    :-ms-input-placeholder {
+         font-size: 13px;
+    }
+    :-moz-placeholder {
+         font-size: 13px;
+    }
+}

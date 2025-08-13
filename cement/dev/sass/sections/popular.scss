@@ -1,0 +1,13 @@
+.popular{
+  padding: 50px 0;
+  padding-bottom: 40px;
+
+  &__title{
+    margin-bottom: 40px;
+    text-align: center;
+    color: $sc2;
+    font-size: 20px;
+    font-weight: 700;
+    text-transform: uppercase;
+  }
+}

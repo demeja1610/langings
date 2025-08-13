@@ -1,0 +1,67 @@
+.ninth-section{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f8f8f8;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    flex-wrap: wrap;
+
+
+    &__logo{
+        width: 10%;
+    }
+
+    &__img{
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+        width: 100%;
+        height:auto;
+    }
+}
+
+@media(min-width: 1921px){
+    .ninth-section{
+        padding-top: 5vh;
+        padding-bottom: 5vh;
+    }
+}
+
+@media(max-width: 1250px){
+    .ninth-section{
+        padding-left: 15px;
+        padding-right: 15px;
+        flex-wrap: wrap;
+    }
+}
+
+@media(max-width: 768px){
+    .ninth-section{
+       
+        &__logo{
+            width: 33%;
+            padding: 50px;
+        }
+    }
+}
+
+@media(max-width: 580px){
+    .ninth-section{
+       
+        &__logo{
+            width: 33%;
+            padding: 30px;
+        }
+    }
+}
+
+@media(max-width: 400px){
+    .ninth-section{
+       
+        &__logo{
+            width: 33%;
+            padding: 15px;
+        }
+    }
+}

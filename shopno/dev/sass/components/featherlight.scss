@@ -1,0 +1,40 @@
+.featherlight{
+
+  .featherlight{
+
+    &-content{
+      padding: 0;
+      border-bottom: 0;
+      overflow: visible;
+    }
+
+    &-close-icon{
+      background-color: transparent;
+      outline: none;
+      color: transparent;
+      width: 30px;
+      height: 30px;
+      right: -40px;
+      top: -40px;
+      
+      &::before, &::after{
+        content: "";
+        width: 30px;
+        height: 4px;
+        background-color: $s4;
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        border-radius: 4px;
+      }
+
+      &::before{
+        transform: translate(-50%, -50%) rotate(45deg);
+      }
+
+      &::after{
+        transform: translate(-50%, -50%) rotate(-45deg);
+      }
+    }
+  }
+}

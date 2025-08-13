@@ -1,0 +1,32 @@
+@font-face {
+    font-family: "Chift Display";
+    src: url("../fonts/ChiftDisplay-Bold.eot"); /* IE9 Compat Modes */
+    src: url("../fonts/ChiftDisplay-Bold.ttf") format("truetype"), /* Safari, Android, iOS */
+        url("../fonts/ChiftDisplay-Bold.woff") format("woff"), /* Modern Browsers */
+        url("../fonts/ChiftDisplay-Bold.woff2") format("woff2"); /* Modern Browsers */
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Gilroy";
+    src: url("../fonts/Gilroy-Regular.eot"); /* IE9 Compat Modes */
+    src: url("../fonts/Gilroy-Regular.ttf") format("truetype"), /* Open Type Font */
+      url("../fonts/Gilroy-Regular.woff") format("woff"), /* Modern Browsers */
+      url("../fonts/Gilroy-Regular.woff2") format("woff2"); /* Modern Browsers */
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Playfair Display";
+    src: url("../fonts/PlayfairDisplay-Italic.eot"); /* IE9 Compat Modes */
+    src: url("../fonts/PlayfairDisplay-Italic.ttf") format("truetype"), /* Open Type Font */
+      url("../fonts/PlayfairDisplay-Italic.woff") format("woff"), /* Modern Browsers */
+      url("../fonts/PlayfairDisplay-Italic.woff2") format("woff2"); /* Modern Browsers */
+    font-weight: bold;
+    font-style: italic;
+    font-display: swap;
+}

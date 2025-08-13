@@ -1,0 +1,199 @@
+.eighth-section{
+
+    &__team{
+        display: flex;
+        justify-content: space-between;
+
+        &-member{
+            width: 31%;
+            transition: .5s;
+
+            &:hover{
+
+                .eighth-section__team-member-image{
+                    transform: translate(-10px, -10px);
+                    box-shadow: 10px 10px 0px $brand-ocean;
+
+                    &::after{
+                        transform: translate(10px, 10px);
+                    }
+
+                    &::before{
+                        opacity: 0.9;
+                    }
+
+                    .eighth-section__team-member-socials{
+                        opacity: 1;
+                    }
+                }
+            }
+
+            &-image{
+                position: relative;
+                height: 470px;
+                max-height: 470px;
+                transition: .5s;
+                @include bg-before-linear;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                margin-bottom: 30px;
+                background-size: cover;
+                background-repeat: no-repeat;
+
+                &:before{
+                    opacity: 0;
+                    transition: .5s;
+                }
+            }
+
+            &-socials{
+                position: relative;
+                display: flex;
+                background-color: $pink;
+                opacity: 0;
+                transition: .5s;
+            }
+
+            &-social{
+                text-decoration: none;
+                width: 56px;
+                height: 56px;
+                background-color: $yellow;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                margin-right: 1px;
+                transition: .5s;
+
+                &:last-child{
+                    margin-right: 0;
+                }
+
+                &-icon{
+                    fill: $pink;
+                    transition: fill .5s;
+                }
+
+                &:hover{
+                    background-color: $pink;
+
+                    .eighth-section__team-member-social-icon{
+                        fill: $white;
+                    }
+                }
+            }
+
+            &-name{
+                text-align: center;
+                color: $brand-black;
+                font-size: 14px;
+                font-weight: 400;
+                text-transform: uppercase;
+                margin-bottom: 10px;
+            }
+
+            &-profession{
+                display: block;
+                width: 100%;
+                color: $gray;
+                font-family: "Roboto";
+                font-size: 15px;
+                font-weight: 300;
+                font-style: italic;
+                line-height: 24px;
+                text-align: center;
+            }
+        }
+    }
+}
+
+@media(min-width: 1921px){
+    .eighth-section{
+
+        &__team{
+    
+            &-member{
+    
+                &:hover{
+    
+                    .eighth-section__team-member-image{
+                        transform: translate(-1vh, -1vh);
+                        box-shadow: 1vh 1vh 0px $brand-ocean;
+    
+                        &::after{
+                            transform: translate(1vh, 1vh);
+                        }
+                    }
+                }
+    
+                &-image{
+                    height: 47vh;
+                    max-height: 47vh;
+                    margin-bottom: 3vh;
+                }
+    
+                &-social{
+                    width: 5.6vh;
+                    height: 5.6vh;
+                    margin-right: 0.052083vw;
+
+                    &-icon{
+                        width: 2.6vh;
+                        height: 2.6vh;
+                    }
+                }
+    
+                &-name{
+                    font-size: 1.4vh;
+                    margin-bottom: 1vh;
+                }
+    
+                &-profession{
+                    font-size: 1.5vh;
+                    font-weight: 300;
+                    line-height: 2.4vh;
+                }
+            }
+        }
+    }
+}
+
+@media(max-width: 1250px){
+    .eighth-section{
+
+        &__team{
+            padding: 0 15px;
+            flex-wrap: wrap;
+        }
+    }
+}
+
+@media(max-width: 768px){
+    .eighth-section{
+
+        &__desc{
+            margin-bottom: 40px;
+        }
+
+        &__team{
+           
+            &-member{
+                width: 48%;
+                margin-bottom: 4%;
+            }
+        }
+    }
+}
+
+@media(max-width: 580px){
+    .eighth-section{
+
+        &__team{
+           
+            &-member{
+                width: 100%;
+            }
+        }
+    }
+}

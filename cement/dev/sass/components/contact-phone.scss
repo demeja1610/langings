@@ -1,0 +1,26 @@
+.contact-phone{
+  display: flex;
+  align-items: center;
+  padding: 5px;
+  color: #fff;
+
+  &__text{
+    margin-right: 10px;
+  }
+
+  &__phone{
+    color: inherit;
+  }
+}
+
+@media(max-width: 440px){
+  .contact-phone{
+    flex-direction: column;
+    align-items: center;
+
+    &__text{
+      margin-right: 0;
+      margin-bottom: 5px;
+    }
+  }
+}

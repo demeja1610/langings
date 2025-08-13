@@ -1,0 +1,34 @@
+.to-up-btn{
+	width: 50px;
+	height: 50px;
+	position: fixed;
+	bottom: 20px;
+	right: 20px;
+	border: 2px solid $s2;
+	border-radius: 50%;
+	transition: .3s;
+	outline: none;
+	cursor: pointer;
+	background-color: transparent;
+	transform: translateX(calc(100% + 30px));
+	z-index: 5;
+
+	&>svg{
+		transition: all .5s;
+		transform: rotate(-90deg);
+		fill: $s2;
+	}
+
+	&.active{
+		transform: translateX(0);
+	}
+
+	&:hover{
+		background-color:darken($s2, 30%);
+
+		&>svg{
+			fill:$white;
+			opacity: 1;
+		}
+	}
+}

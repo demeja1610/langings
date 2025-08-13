@@ -1,0 +1,100 @@
+.main-footer{
+    padding: 25px 0;
+
+    >.container{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        
+        .policy-trigger{
+            text-align: right;
+            display: block;
+        }
+    }
+
+    &__logo{
+        width: 100px;
+        height: 100px;
+        margin-right: 25px;
+
+        &-wrapper{
+            display: flex;
+            align-items: center;
+            color: #c69c6d;
+            font-family: "Proxima Nova";
+            font-size: 29px;
+            font-weight: 900;
+            text-transform: uppercase;
+        }
+
+        &-img{
+            width: 100%;
+            height: auto;
+        }
+    }
+
+    .order-call{
+        margin-bottom: 10px;
+    }
+
+    &__email, .developer{
+        display: block;
+        text-align: right;
+        color: #ffffff;
+        font-family: "Proxima Nova";
+        font-size: 20px;
+        font-weight: 300;
+        margin-bottom: 10px;
+        transition: .3s;
+
+        &:hover{
+            color: #c69c6d;
+        }
+
+        &:last-child{
+            margin-bottom: 0;
+        }
+    }
+}
+
+@media(max-width: 920px){
+    .main-footer{
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+}
+
+@media(max-width: 675px){
+    .main-footer{
+        padding-left: 10px;
+        padding-right: 10px;
+
+        >.container{
+            flex-direction: column;
+            justify-content: flex-start;
+        }
+
+        &__logo{
+
+            &-wrapper{
+                margin-bottom: 20px;
+            }
+        }
+
+        &__email{
+            text-align: center;
+        }
+    }
+}
+
+@media(max-width: 375px){
+    .main-footer{
+
+        &__logo{
+
+            &-wrapper{
+                font-size: 20px;
+            }
+        }
+    }
+}

@@ -1,0 +1,72 @@
+*{
+  font-family: "Gotham Pro";
+  line-height: 1;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body{
+  overflow-x: hidden;
+}
+
+html{
+  
+  &.no-webp{
+
+    .fast-delivery{
+      background-image: url(../images/bg1.jpg);
+    }
+  }
+
+  &.active-overlay{
+    overflow: hidden;
+  }
+
+  &.place-order-active{
+    
+    .overlay{
+      z-index: 12;
+    }
+  }
+
+  &.active-modal{
+
+    .overlay{
+      z-index: 99 !important;
+    }
+
+    .modal{
+      z-index: 100 !important;
+    }
+  }
+}
+
+body{
+  min-height: 100vh;
+  height: 100%;
+
+  >.policy-section{
+    padding-top: 50px;
+    padding-bottom: 50px;
+  }
+}
+
+img.lazy{
+  opacity: 0;
+  transition: .3s;
+  
+  &.loaded, &.error{
+    opacity: 1;
+  }
+}
+
+.dn{
+  display: none !important;
+}
+
+.grecaptcha{
+  >div{
+    margin-bottom: 15px;
+  }
+}

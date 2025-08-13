@@ -1,0 +1,45 @@
+// require
+@import 'var.scss';
+@import 'common.scss';
+@import 'fonts.scss';
+@import 'keyframes.scss';
+@import 'scrollbar.scss';
+
+// libs
+@import 'libs/toastify.css';
+
+// components
+@import 'components/mini-contacts.scss';
+@import 'components/header-toggler.scss';
+@import 'components/btn.scss';
+@import 'components/container.scss';
+@import 'components/logo.scss';
+@import 'components/main-nav.scss';
+@import 'components/order-call.scss';
+@import 'components/shop.scss';
+@import 'components/contacts-pane.scss';
+@import 'components/overlay.scss';
+@import 'components/modal.scss';
+@import 'components/input-text.scss';
+@import 'components/to-top.scss';
+@import 'components/toastify.scss';
+@import 'components/mini-cart.scss';
+@import 'components/place-order.scss';
+@import 'components/cart-overlay.scss';
+@import 'components/textarea.scss';
+@import 'components/contact-phone.scss';
+
+
+// sections
+@import 'sections/main-header.scss';
+@import 'sections/fast-delivery.scss';
+@import 'sections/advantages.scss';
+@import 'sections/popular.scss';
+@import 'sections/delivery.scss';
+@import 'sections/map.scss';
+@import 'sections/main-footer.scss';
+@import 'sections/not-found.scss';
+@import 'sections/policy.scss';
+
+// common @media
+@import 'media.scss';

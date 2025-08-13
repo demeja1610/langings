@@ -1,0 +1,5 @@
+.textarea{
+  @extend .input-text;
+  resize: none !important;
+  height: 120px;
+}

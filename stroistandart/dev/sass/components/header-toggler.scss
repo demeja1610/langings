@@ -1,0 +1,52 @@
+.header-toggler{
+  width: 40px;
+  height: 40px;
+  position: fixed;
+  top: 0px;
+  right: 0px;
+  background-color: transparent;
+  transform: translate(-15px, 15px);
+  border: none;
+  outline: none;
+  background-color: $sc1;
+  border-radius: 50%;
+  z-index: 8;
+  cursor: pointer;
+  display: none;
+  transition: .3s;
+
+  &__icon{
+    width: 30px;
+    height: 3px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    background-color: #fff;
+    border-radius: 1.5px;
+    transform: translate(-50%, -50%);
+
+    &::before, &::after{
+      content:"";
+      width: 100%;
+      height: 100%;
+      position: absolute;
+      top: 0;
+      left: 0;
+      background-color: #fff;
+    }
+
+    &::before{
+      transform: translate(0, -7px);
+    }
+
+    &::after{
+      transform: translate(0, 7px);
+    }
+  }
+}
+
+@media(max-width: 950px){
+  .header-toggler{
+      display: block;
+  }
+}

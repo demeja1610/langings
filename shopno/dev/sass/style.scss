@@ -1,0 +1,138 @@
+@import 'var.scss';
+
+// common styles
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: Montserrat, sans-serif;
+	line-height: 1;
+}
+
+body{
+	overflow-x: hidden;
+
+	&.active-menu{
+		overflow: hidden;
+
+		.page-header{
+			background-color: transparent;
+		}
+
+		.logo{
+			border-color: $s4;
+			color: $s4;
+		}
+
+		.main-menu{
+			transform: scale(1);
+			opacity: 1;
+		}
+
+		.open-menu-btn{
+			z-index: 13;
+			position: relative;
+
+			&__line{
+				background-color: transparent;
+
+				&::before{
+					background-color: $white;
+					transform: translate(0, 0) rotate(45deg);
+				}
+
+				&::after{
+					background-color: $white;
+					transform: translate(0, 0) rotate(-45deg);
+				}
+			}
+		}
+	}
+
+	>div:first-child{
+		display: none !important;
+	}
+
+	> .cbalink{
+		display: none !important;
+	}
+
+	> div[style="text-align: center;"]{
+		display: none !important;
+	}
+}
+
+img[data-src], source[data-srcset]{
+	opacity: 0;
+	display: block;
+	transition: .3s;
+
+	&.loaded{
+		opacity: 1;
+	}
+}
+
+.container{
+	padding: 0 calc(50% - (1440px / 2));
+}
+
+.color-selection{
+	background-color: rgba($s2, 0.5);
+}
+
+.developer{
+	color: $s4;
+	text-decoration: none;
+	padding: 10px;
+	transition: .3s;
+	font-size: 16px;
+
+	&:hover{
+		text-decoration: underline;
+	}
+}
+
+@media(max-width: 1440px){
+	.container{
+		padding: 0 15px;
+	}
+}
+
+// requires
+
+
+// libs
+@import 'libs/animation.scss';
+@import 'libs/lightgallery/lightgallery.scss';
+@import 'libs/splide/core/splide-core.scss';
+
+// components
+@import 'components/main-menu.scss';
+@import 'components/logo.scss';
+@import 'components/open-menu-btn.scss';
+@import 'components/btn.scss';
+@import 'components/section-title.scss';
+@import 'components/section-subtitle.scss';
+@import 'components/textarea.scss';
+@import 'components/send-btn.scss';
+@import 'components/social-links.scss';
+@import 'components/to-up-btn.scss';
+@import 'components/modal.scss';
+@import 'components/success-modal.scss';
+@import 'components/error-modal.scss';
+@import 'components/overlay.scss';
+@import 'components/submit-close-modal.scss';
+@import 'components/splide.scss';
+@import 'components/input-text_and_email.scss';
+
+// sections
+@import 'sections/page-header.scss';
+@import 'sections/intro.scss';
+@import 'sections/about-us.scss';
+@import 'sections/contacts.scss';
+@import 'sections/features.scss';
+@import 'sections/partners.scss';
+@import 'sections/services.scss';
+@import 'sections/team.scss';
+@import 'sections/testimonial.scss';
+@import 'sections/page-footer.scss';
